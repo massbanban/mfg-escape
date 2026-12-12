@@ -40,10 +40,11 @@
   }
 
   // 作成ツール用：答え（複数可）ごとに正解メッセージを暗号化
-  async function sealQuestion(q, salt, iterations) {
+  // nextId: 正解画面に出す「次の謎」のid（なければリンクなし）。答えと同じく暗号化するので正解した人にしか見えない
+  async function sealQuestion(q, salt, iterations, nextId) {
     const variants = [...new Set((q.answers || []).map(normalize).filter(Boolean))];
     if (!variants.length) throw new Error(`謎「${q.id}」に答えがありません`);
-    const payload = enc.encode(JSON.stringify({ message: q.success || "正解！" }));
+    const payload = enc.encode(JSON.stringify(nextId ? { message: q.success || "正解！", next: String(nextId) } : { message: q.success || "正解！" }));
     const locks = [];
     for (const v of variants) {
       const key = await deriveKey(v, salt, q.id, iterations);

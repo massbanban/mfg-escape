@@ -39,6 +39,10 @@
   .clear { text-align: center; }
   .clear .big { font-size: 34px; color: var(--ok); letter-spacing: .15em; margin: 10px 0 18px; }
   .clear .msg { white-space: pre-wrap; line-height: 1.9; text-align: left; background: #0e0c13; padding: 16px; border-radius: 10px; }
+  .next {
+    display: block; margin-top: 18px; padding: 14px; border-radius: 10px; text-decoration: none;
+    background: var(--accent); color: #1a1408; font-weight: bold; font-size: 18px;
+  }
   .hint { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.7; }
   .foot { text-align: center; color: var(--muted); font-size: 13px; margin-top: 16px; }
 </style>
@@ -75,10 +79,18 @@
     return;
   }
 
+  // 正解画面の「次の謎へ」ボタン
+  function nextLink(nextId) {
+    const n = nextId && D.questions.find((x) => x.id === nextId);
+    if (!n) return "";
+    return `<a class="next" href="?q=${encodeURIComponent(n.id)}">${esc(n.title || "次の謎")}へ進む</a>`;
+  }
+
   function showClear(res) {
     app.innerHTML = `<div class="card clear"><div class="label">${esc(q.title)}</div>
       <div class="big">正 解</div>
-      <div class="msg">${esc(res.message)}</div></div>${foot()}`;
+      <div class="msg">${esc(res.message)}</div>
+      ${nextLink(res.next)}</div>${foot()}`;
   }
 
   // 一度正解した謎は、もう一度開いても正解画面を出す（同じ端末のみ）
