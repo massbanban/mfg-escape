@@ -5,55 +5,71 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>解答入力</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
 <style>
-  /* 見た目はここの色を変えるだけで物語に合わせられます */
+  /* レトロゲーム風（ドット絵フォント DotGothic16 / SIL Open Font License） */
   :root {
-    --bg: #14121a; --panel: #1f1c28; --text: #ece8f4; --muted: #9a93ab;
-    --accent: #d9b45a; --ok: #6fcf97; --ng: #e5737a;
+    --bg: #0b0f24; --panel: #18246a; --panel2: #0f1748; --text: #ffffff; --muted: #b8c0ff;
+    --accent: #ffd84a; --ok: #7dff9a; --ng: #ff7b7b; --line: #ffffff;
   }
-  * { box-sizing: border-box; }
+  * { box-sizing: border-box; border-radius: 0 !important; }
   body {
     margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
-    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
-    display: flex; align-items: center; justify-content: center; padding: 24px;
+    font-family: "DotGothic16", "MS Gothic", monospace; letter-spacing: .04em;
+    display: flex; align-items: center; justify-content: center; padding: 20px;
+    -webkit-font-smoothing: none; font-smooth: never;
   }
   main { width: 100%; max-width: 440px; }
-  .card { background: var(--panel); border: 1px solid #ffffff14; border-radius: 14px; padding: 28px 22px; }
-  .label { color: var(--accent); letter-spacing: .2em; font-size: 13px; }
-  h1 { font-size: 24px; margin: 6px 0 14px; }
-  .prompt { color: var(--muted); line-height: 1.8; white-space: pre-wrap; margin: 0 0 20px; }
-  input {
-    width: 100%; font-size: 20px; padding: 14px; border-radius: 10px;
-    border: 1px solid #ffffff30; background: #0e0c13; color: var(--text); font-family: inherit;
+  /* ゲームのウィンドウ風：白い二重枠 */
+  .card {
+    background: var(--panel); padding: 22px 18px;
+    border: 4px solid var(--line); outline: 4px solid var(--panel2); box-shadow: 0 0 0 8px var(--line);
+    margin: 8px;
   }
-  input:focus { outline: 2px solid var(--accent); }
+  .label { color: var(--accent); font-size: 15px; }
+  .label::before { content: "▶ "; }
+  h1 { font-size: 24px; font-weight: normal; margin: 6px 0 12px; }
+  .prompt { color: var(--muted); line-height: 1.8; white-space: pre-wrap; margin: 0 0 18px; }
+  input, select {
+    width: 100%; font-size: 19px; padding: 12px; font-family: inherit;
+    border: 3px solid var(--line); background: var(--panel2); color: var(--text);
+    -webkit-appearance: none; appearance: none;
+  }
+  select {
+    background-image: linear-gradient(45deg, transparent 50%, var(--line) 50%), linear-gradient(-45deg, transparent 50%, var(--line) 50%);
+    background-position: calc(100% - 22px) 50%, calc(100% - 14px) 50%;
+    background-size: 8px 8px; background-repeat: no-repeat; padding-right: 40px;
+  }
+  input:focus, select:focus { outline: 3px solid var(--accent); outline-offset: 0; }
   button {
-    width: 100%; margin-top: 12px; font-size: 18px; padding: 14px; border: 0; border-radius: 10px;
-    background: var(--accent); color: #1a1408; font-weight: bold; font-family: inherit; cursor: pointer;
+    width: 100%; margin-top: 14px; font-size: 20px; padding: 12px; font-family: inherit; cursor: pointer;
+    background: var(--accent); color: #1a1408; border: 3px solid var(--line); box-shadow: 4px 4px 0 #000;
   }
+  button:active { transform: translate(4px, 4px); box-shadow: none; }
   button:disabled { opacity: .5; }
-  button.sub { background: transparent; color: var(--muted); border: 1px solid #ffffff25; font-weight: normal; font-size: 15px; }
-  .result { margin-top: 18px; min-height: 1.5em; text-align: center; font-size: 18px; }
-  .ng { color: var(--ng); animation: shake .35s; }
+  button.sub { background: var(--panel2); color: var(--muted); font-size: 16px; }
+  .result { margin-top: 16px; min-height: 1.5em; text-align: center; font-size: 18px; }
+  .ng { color: var(--ng); animation: shake .3s steps(2); }
   @keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
   .clear { text-align: center; }
-  .clear .big { font-size: 34px; color: var(--ok); letter-spacing: .15em; margin: 10px 0 18px; }
-  .clear .msg { white-space: pre-wrap; line-height: 1.9; text-align: left; background: #0e0c13; padding: 16px; border-radius: 10px; }
+  .clear .big { font-size: 34px; color: var(--ok); letter-spacing: .2em; margin: 10px 0 16px; }
+  .clear .msg { white-space: pre-wrap; line-height: 1.9; text-align: left; background: var(--panel2); border: 3px solid var(--line); padding: 14px; }
   .next {
-    display: block; margin-top: 18px; padding: 14px; border-radius: 10px; text-decoration: none;
-    background: var(--accent); color: #1a1408; font-weight: bold; font-size: 18px;
+    display: block; margin-top: 16px; padding: 12px; text-decoration: none; font-size: 19px;
+    background: var(--accent); color: #1a1408; border: 3px solid var(--line); box-shadow: 4px 4px 0 #000;
   }
   .steps { margin: 0 0 4px; }
-  .step { background: #0e0c13; border: 1px solid #ffffff30; border-radius: 10px; padding: 10px 12px; }
-  .step .who { font-size: 14px; color: var(--muted); margin-bottom: 6px; }
-  .step.enemy { border-style: dashed; color: var(--muted); font-size: 16px; }
-  .step select {
-    width: 100%; font-size: 18px; padding: 10px; border-radius: 8px; border: 1px solid #ffffff30;
-    background: var(--panel); color: var(--text); font-family: inherit;
-  }
-  .arrow { text-align: center; color: var(--muted); line-height: 1.6; }
+  .step { background: var(--panel2); border: 3px solid var(--line); padding: 10px 12px; }
+  .step .who { font-size: 15px; color: var(--accent); margin-bottom: 8px; }
+  .step .who::before { content: "▶ "; }
+  .step .target { margin-top: 8px; }
+  .step.enemy { border-style: dashed; color: var(--muted); display: flex; justify-content: space-between; font-size: 16px; }
+  .step.enemy .dmg { color: var(--ng); }
+  .arrow { text-align: center; color: var(--muted); line-height: 1.5; }
   .hint { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.7; }
-  .foot { text-align: center; color: var(--muted); font-size: 13px; margin-top: 16px; }
+  .foot { text-align: center; color: var(--muted); font-size: 14px; margin-top: 20px; }
 </style>
 </head>
 <body>
@@ -102,16 +118,41 @@
       ${nextLink(res.next)}</div>${foot()}`;
   }
 
-  // プルダウン式：steps の options がある欄は選択肢、ない欄は相手の行動などの表示だけ
+  // プルダウン式：options がある欄は選択肢、ない欄は相手の行動などの表示だけ
+  // options の要素は文字列、または { "label": "ピンフ", "targets": ["ヒヨリ", ...] }（選ぶと対象のプルダウンが出る）
+  const optLabel = (o) => (typeof o === "string" ? o : o.label);
   function stepsHtml(steps) {
     return `<div class="steps">` + steps.map((st, i) => {
       const box = st.options
-        ? `<div class="step"><div class="who">${esc(st.label)}</div>
-             <select class="sel"><option value="">選んでください</option>
-             ${st.options.map((o) => `<option>${esc(o)}</option>`).join("")}</select></div>`
-        : `<div class="step enemy">${esc(st.label)}</div>`;
-      return (i ? `<div class="arrow">↓</div>` : "") + box;
+        ? `<div class="step" data-i="${i}"><div class="who">${esc(st.label)}</div>
+             <select class="sel"><option value="">えらんでください</option>
+             ${st.options.map((o) => `<option>${esc(optLabel(o))}</option>`).join("")}</select>
+             <div class="target"></div></div>`
+        : `<div class="step enemy"><span>${esc(st.label)}</span>${st.damage != null ? `<span class="dmg">${esc(st.damage)} ダメージ</span>` : ""}</div>`;
+      return (i ? `<div class="arrow">▼</div>` : "") + box;
     }).join("") + `</div>`;
+  }
+  // 1つ目で「ピンフ」などを選んだら、対象を選ぶ2つ目のプルダウンを出す
+  function wireTargets(steps) {
+    document.querySelectorAll(".step[data-i]").forEach((el) => {
+      const st = steps[+el.dataset.i], sel = el.querySelector(".sel"), tg = el.querySelector(".target");
+      sel.addEventListener("change", () => {
+        const o = st.options.find((x) => optLabel(x) === sel.value);
+        tg.innerHTML = o && o.targets
+          ? `<select class="tsel"><option value="">だれに？</option>${o.targets.map((t) => `<option>${esc(t)}</option>`).join("")}</select>`
+          : "";
+      });
+    });
+  }
+  // 選んだ内容を「ピンフ → ヒヨリ」の形にする。未選択があれば null
+  function stepAnswers() {
+    const vals = [];
+    for (const el of document.querySelectorAll(".step[data-i]")) {
+      const a = el.querySelector(".sel").value, t = el.querySelector(".tsel");
+      if (!a || (t && !t.value)) return null;
+      vals.push(t ? `${a} → ${t.value}` : a);
+    }
+    return vals;
   }
 
   // 一度正解した謎は、もう一度開いても正解画面を出す（同じ端末のみ）
@@ -131,17 +172,18 @@
 
   const form = document.getElementById("f"), input = document.getElementById("a"),
         btn = document.getElementById("b"), out = document.getElementById("r");
-  const sels = [...document.querySelectorAll(".sel")];
+  if (q.steps) wireTargets(q.steps);
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     let answer;
     if (q.steps) {
-      if (sels.some((s) => !s.value)) {
+      const vals = stepAnswers();
+      if (!vals) {
         void out.offsetWidth; out.className = "result ng"; out.textContent = "すべての行動を選んでください。";
         return;
       }
-      answer = sels.map((s) => s.value).join("|"); // 例：ピンフ→ヒヨリ|リーチ|トイトイホー
+      answer = vals.join("|"); // 例：ピンフ → ヒヨリ|リーチ|トイトイホー
     } else {
       if (!input.value.trim()) return;
       answer = input.value;

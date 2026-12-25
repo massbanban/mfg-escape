@@ -13,16 +13,16 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "YDJ95Nej6IiGTgFO",
-     "ct": "VXpoH4F2rrOj4y4YXId5IQqW7EBpKd8ZDhIdqtqrAd2xSFLqAg8vzJ6nauyM2JjG07Qyujs+TxhIcmtMG0l6whSzraMYgp50oRzUQ7G/G1l9A8bC9FT9aUl9KoN8FZ6LKugVKlrA"
+     "iv": "vkNTI7U9YEGhN9/v",
+     "ct": "Ap4jxMuazDGH4ildoWUFWyr5NHOj3OsF+QHi763G5Lrqe0bIBo9CauviPBeLfSnv7bBbyeKwkam39Kst8BeiFGM1kPCCrPnVWPE9WKw9EOckdn9qCMAXkQS0+NktPrTRBWVD54+u"
     },
     {
-     "iv": "NrYP+AIodibfPwsD",
-     "ct": "koe0jGg4QeIOQdA/jE4UTJZCRTDSfkptlmGisubqOdwNPnZXoNVGGbJ5ZNSO+0D/FU5oPlwJsgZbh/ZSKsq2cKrAh3Dhjnbn1xNNgyxm2lD+RX/9U+7zwnmHL+Q44FnT3cFM+tVQ"
+     "iv": "7BPdKuH66nSHtEES",
+     "ct": "YwzCBP8CYQjgIwz9H96pTjSwtH2IO9nzqAuf8o2apnw5TJVa702KADLEiu6HLWkZj7L3WigKDMtYwjkjIrgpfrj/PhRP/PDBLBxgbi34NGiTxBzpr6cnmF+StwTzWu/TQBwPEQK8"
     },
     {
-     "iv": "enCMcQkBI3zbDmaS",
-     "ct": "9B5fH56alRqVgEcOb0f0uEMzARyCwHT4udWJYNz7bi0YfdjfHQEhCAiukISqD+KvtZSMraMhkWhUWlo3n9defI0gPUgTGxtq7Z70kHFm2vLWeFuKh+VB95sabaAUtt99bVrWhjF3"
+     "iv": "Ot1BR0ibInXkYDAZ",
+     "ct": "TyiqtLiuZS+q/JDPnQA4ivEQrDPt6WMQp8TS08aKSClsA69+I0PAOAi+5X/GNolAEarlJ0yggevrp9MuIIR0QaD5O/9F/L1S3CnjCbjwK43Vt1tilCxvyT6CfEC3uKpEvCPSzx8I"
     }
    ]
   },
@@ -36,12 +36,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "rQqWMC29YqP1QE0Y",
-     "ct": "3h9KMRZ3QtgYSn7xQMUAXIE+4dVuN2yqe6nCFmBo6qOrnC0f9CR69xp4I1JC626r3gWsRmlIZFJK+OKZEJTnJ4kdPcevCZRGk2hA80Snuz8P+4Uyx+ELO33fb5lZmqmCbA50u/2EUinvvDT5lxCp"
+     "iv": "bKwkuRZPH1FLtFpg",
+     "ct": "y0VHvKi5hrnTswWhmFiG/36dUIjEhk9mFxkfdrS0r4qUBVlc5VzdCebEyXVMEBmd2ABXz2zS7JQxLNIT+11N/Szaa0wQZTfugMwAvC6wLoRdXzrW2dMnCwN58/lpx8uTticJmPEDSryxjT2elPuS"
     },
     {
-     "iv": "LeV9hhpRbAqfXjID",
-     "ct": "TCxwKlI5uZGWrxuk5ft3EclTGTWHD1Q85uktRxKc5K5BITfNVixWwDhJaMYCN8/Zfq10YNFSsb0d4jpLWygksfVvQ74185GBmvxtbAGY1MI9bI9paXAOVS/ZUL2VxijW/hHhTcVFKUbd7kJKYxWH"
+     "iv": "admKBtr6gZYxV6a5",
+     "ct": "qPL1gxpYJ/RMzDQqfQ0OPpbvmfZLkBUuT0jMSst9M+3gqctEO+2UxPkY7pExRh9MRf/YBkb6yPFKtKbl+wXz9z2gXkx6Wk9wz3TNz1rittzNSK9Gzga/RfYOXdFTVchpjWu2JCIxgIJJBkyszh0g"
     }
    ]
   },
@@ -52,8 +52,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "x0aJze2CX/Qa0F2c",
-     "ct": "DqsO3Dvck8yO37jJVxUpHyOM1fmT3+DtPs5DsvAjOJv8DEHCoPHmlEYVhTGBFzWbKmzajz2NZluk4QXuASienKQ3fQOQvgzAkeZN8jj9iJ+fZRnKy7HB3/v4ycs7iUKsH4JXAIj8sxKX/5ltINyjPl2pTVI="
+     "iv": "8T842wY4p0EuD4vv",
+     "ct": "CyRnuk1Vo55wZRv4EoPp9QUJy8fqndOO3fhew+7ATcEJwJ2AKYHKNgLoShfubkk/vjGlr348x2lgNke/onYdXsC3IlN2RPSfhpts/Qi/FEUjV6Khsg0tcQUmatfXeNOjhI9mnvTHr1N0HN8vNj4CXdshzcc="
     }
    ]
   },
@@ -66,12 +66,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "75AjLlNuXHERuWsH",
-     "ct": "rrqRP/FAFCXKxLm5OYmvbydDoT9u6/StOGKz2GxO0/2qys6Zz/zzgm67u67nUNM3VBdhc51Kx1+I60Qh0WOmXIT1C4DnHjde9k5wP6qediNAHLzA/wfuvn9zae3EZfbhtPDsGArIhYW/MxPflW9hsNc="
+     "iv": "8KwvtxsgCipokujw",
+     "ct": "JO/OCPx+xNju1n2gYgRDSwlPWl7fP3Si2nvHUgrUVlvZRCTuTAa8YCGVOchBG5AxO6Gz5QdhvYsh8hj9hsiiI5853xQYsdcMQrad2lq4eIXhpKk4+CNFrMp2rT/PG/br5KMQt61PM4wl5ldCw1OTYcw="
     },
     {
-     "iv": "yMxLrdhBTdbr+S7W",
-     "ct": "TqBP8sfQCClwE0FunlgvH1n8hR8a++0roXU9WfnfS6Vlu/i7CCS1SMrC+4rCOHNeXSNA/94Uvw1P3r9mPXflLKg2oVHY1CPuxjOmq8/Wd6yabsZbEasTXGK3UJLXLF1hqx7QSRrM7LhaNst6t9j7CTc="
+     "iv": "o21pERRvXekDQ28M",
+     "ct": "bQFs0sCnS/yF7sGFZz9EvAdyC1jQXRwDxRjQpWkypTcH5nx39NINIucfZ9zqZaw6nwQM0qRMukrQI3tQdRTSyh7XzBX6bEMovUiwXlgCZ41fGYbIVEIxcjZPU3Jms4jzV+wzWWmBRTgYIlQwh5Vs02Q="
     }
    ]
   },
@@ -85,8 +85,8 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "HRxmem1l8xZsTbHr",
-     "ct": "sWyZBv82PXvopwhswRkp6u3BOM+2dgbPNuVdpCt48aWmt9rX3FquPiQ6IUj/Pa8uN2+x0iDrs7I0DC6mfS/oeEXOzziOwGQjcFVeMR3EiYIkaUJY0sBw0+OfqOxO9SeqaiJjLD6fgKQGE9eOxIA="
+     "iv": "wkGdUDxb7Z82S0Oo",
+     "ct": "gxW4CMafqhkJRZ0XlMhAPcRmuH/BZsdQX/ba1ZuW411nGifbReONyunbZn1/4LYW6NeDZsrzpV6aPOLu74b73L74yhu5NZo+Bf+sOaBjNYARgxVb7VKXg75hYIquQK/g/CEKYUeQcZKvhzxNeHs="
     }
    ],
    "steps": [
@@ -94,9 +94,14 @@ window.ESCAPE_DATA = {
      "label": "自分の行動①",
      "options": [
       "リーチ",
-      "ピンフ → ヒヨリ",
-      "ピンフ → イッパツ",
-      "ピンフ → ハンニバル",
+      {
+       "label": "ピンフ",
+       "targets": [
+        "ヒヨリ",
+        "イッパツ",
+        "ハンニバル"
+       ]
+      },
       "トイトイホー"
      ]
     },
@@ -104,30 +109,43 @@ window.ESCAPE_DATA = {
      "label": "自分の行動②",
      "options": [
       "リーチ",
-      "ピンフ → ヒヨリ",
-      "ピンフ → イッパツ",
-      "ピンフ → ハンニバル",
+      {
+       "label": "ピンフ",
+       "targets": [
+        "ヒヨリ",
+        "イッパツ",
+        "ハンニバル"
+       ]
+      },
       "トイトイホー"
      ]
     },
     {
-     "label": "ヒヨリの攻撃"
+     "label": "ヒヨリの攻撃",
+     "damage": 3000
     },
     {
-     "label": "ハンニバルの攻撃"
+     "label": "ハンニバルの攻撃",
+     "damage": 2000
     },
     {
      "label": "自分の行動③",
      "options": [
       "リーチ",
-      "ピンフ → ヒヨリ",
-      "ピンフ → イッパツ",
-      "ピンフ → ハンニバル",
+      {
+       "label": "ピンフ",
+       "targets": [
+        "ヒヨリ",
+        "イッパツ",
+        "ハンニバル"
+       ]
+      },
       "トイトイホー"
      ]
     },
     {
-     "label": "イッパツの攻撃"
+     "label": "イッパツの攻撃",
+     "damage": 3000
     }
    ]
   }
