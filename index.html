@@ -60,6 +60,8 @@
     display: block; margin-top: 16px; padding: 12px; text-decoration: none; font-size: 19px;
     background: var(--accent); color: #1a1408; border: 3px solid var(--line); box-shadow: 4px 4px 0 #000;
   }
+  .status { white-space: pre-wrap; font-size: 20px; line-height: 1.6; margin: 10px 0 16px;
+    background: var(--panel2); border: 3px solid var(--line); padding: 10px 14px; }
   .steps { margin: 0 0 4px; }
   .step { background: var(--panel2); border: 3px solid var(--line); padding: 10px 12px; }
   .step .who { font-size: 15px; color: var(--accent); margin-bottom: 8px; }
@@ -163,8 +165,9 @@
 
   app.innerHTML = `<div class="card">
       <div class="label">${esc(q.title)}</div>
-      <h1>${q.steps ? "行動を選べ" : "答えは？"}</h1>
-      ${q.prompt ? `<p class="prompt">${esc(q.prompt)}</p>` : ""}
+      ${q.steps
+        ? (q.prompt ? `<div class="status">${esc(q.prompt)}</div>` : "")
+        : `<h1>答えは？</h1>${q.prompt ? `<p class="prompt">${esc(q.prompt)}</p>` : ""}`}
       <form id="f" autocomplete="off">
         ${q.steps ? stepsHtml(q.steps) : `<input id="a" placeholder="ここに答えを入力" autocapitalize="off" spellcheck="false">`}
         <button id="b">判定する</button>

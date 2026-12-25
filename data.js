@@ -13,16 +13,16 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "vkNTI7U9YEGhN9/v",
-     "ct": "Ap4jxMuazDGH4ildoWUFWyr5NHOj3OsF+QHi763G5Lrqe0bIBo9CauviPBeLfSnv7bBbyeKwkam39Kst8BeiFGM1kPCCrPnVWPE9WKw9EOckdn9qCMAXkQS0+NktPrTRBWVD54+u"
+     "iv": "5K1w+YsA6QFYAUT0",
+     "ct": "8FYV12FuFFBqgH0q9NN2+NTlBshrmRfEm75Joe8CueEaOBYTkqf9LwOpiZgpzfo9+iQFw4IxQIuouz5wzI8sWOp7+ZSwH3bZmJARlJVKfxDeWNDSQwXQDjUYLKWuW0LE0yqWkqNB"
     },
     {
-     "iv": "7BPdKuH66nSHtEES",
-     "ct": "YwzCBP8CYQjgIwz9H96pTjSwtH2IO9nzqAuf8o2apnw5TJVa702KADLEiu6HLWkZj7L3WigKDMtYwjkjIrgpfrj/PhRP/PDBLBxgbi34NGiTxBzpr6cnmF+StwTzWu/TQBwPEQK8"
+     "iv": "HefxUk0a1DeB3Lh1",
+     "ct": "dT5WK4ftwV59v90bTVWfD4pU7DvdB3vzBbHQ//24PM9siHkjhk+0zWXnCfVy6AVFvd1SiBA6GUch+5XfRN4V+MkhnbKF9FGGWF+w1HXwoEcnBNSuJKMYdOhST6pXZr/RfGsLFkEF"
     },
     {
-     "iv": "Ot1BR0ibInXkYDAZ",
-     "ct": "TyiqtLiuZS+q/JDPnQA4ivEQrDPt6WMQp8TS08aKSClsA69+I0PAOAi+5X/GNolAEarlJ0yggevrp9MuIIR0QaD5O/9F/L1S3CnjCbjwK43Vt1tilCxvyT6CfEC3uKpEvCPSzx8I"
+     "iv": "2AV/kTXV/jUjghdG",
+     "ct": "+AaZYRelSXAOA/Lw41fYp+dHVL7E04+dvu97YLjqlwuF8aUf5UjCqepmT8c2iCxwEN0PuQELK3MkYMEKWguU/iVbOuH3kWf940ug5Fyg//xdPzxwDW5y17fRBCsx5gxxOzYaJ4q3"
     }
    ]
   },
@@ -36,12 +36,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "bKwkuRZPH1FLtFpg",
-     "ct": "y0VHvKi5hrnTswWhmFiG/36dUIjEhk9mFxkfdrS0r4qUBVlc5VzdCebEyXVMEBmd2ABXz2zS7JQxLNIT+11N/Szaa0wQZTfugMwAvC6wLoRdXzrW2dMnCwN58/lpx8uTticJmPEDSryxjT2elPuS"
+     "iv": "2GBZ8bcghjHsroSV",
+     "ct": "JK51YU9RTNmSqX0BTkm7h400+7pqOqL8x9OB11bvzUrl5SqwkebnyzuumFdJbNet7FbztgaGZfldXCcS1r8WChY2Vos4D1z+G+Uw5ZIBt+29Bu1Hq/ya5W/nUH75hs3y74eQB0H1GFNRYvkw3V8R"
     },
     {
-     "iv": "admKBtr6gZYxV6a5",
-     "ct": "qPL1gxpYJ/RMzDQqfQ0OPpbvmfZLkBUuT0jMSst9M+3gqctEO+2UxPkY7pExRh9MRf/YBkb6yPFKtKbl+wXz9z2gXkx6Wk9wz3TNz1rittzNSK9Gzga/RfYOXdFTVchpjWu2JCIxgIJJBkyszh0g"
+     "iv": "EnpvLPLvUN2tinNY",
+     "ct": "aAUNFJ0PbMfp8LlPtNi9WqXvHwZAPTWlwdOOdnuyPEJnW8OuiIiCPFXMd6TjHZSDYMu65LAeNmsNKHYtGPE1xw1OL0iYAHONaGjK0IlhThkab/kHm8nDwG2FtUZarXIAHKVznPN8BZSQwfZHI1VP"
     }
    ]
   },
@@ -52,8 +52,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "8T842wY4p0EuD4vv",
-     "ct": "CyRnuk1Vo55wZRv4EoPp9QUJy8fqndOO3fhew+7ATcEJwJ2AKYHKNgLoShfubkk/vjGlr348x2lgNke/onYdXsC3IlN2RPSfhpts/Qi/FEUjV6Khsg0tcQUmatfXeNOjhI9mnvTHr1N0HN8vNj4CXdshzcc="
+     "iv": "UjwUWkxKt4HSSALm",
+     "ct": "nfSQQNyaimuNfhSjSD00ZtkKoua7OVQCH8UL3TFBEUFTICTXpnZduuSATFipxN+hoIm8v3Fw4WJt6LXxcY9pZwUdcms2K9myGLdwG0uX/ymeS6wnvZ+C2oYgRlVYicq8wveQkz/tcyOAVjPWtcTg5MxW1IE="
     }
    ]
   },
@@ -66,27 +66,27 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "8KwvtxsgCipokujw",
-     "ct": "JO/OCPx+xNju1n2gYgRDSwlPWl7fP3Si2nvHUgrUVlvZRCTuTAa8YCGVOchBG5AxO6Gz5QdhvYsh8hj9hsiiI5853xQYsdcMQrad2lq4eIXhpKk4+CNFrMp2rT/PG/br5KMQt61PM4wl5ldCw1OTYcw="
+     "iv": "t/Hhw37++xYXQqQV",
+     "ct": "9s5nhOXv6UzvmigHGJQaZ+0dB05fNxKAFY2obRqYMknQpIXygyj/mxJfE4Zn6uwWipbWqg5dxJ09vaf9mxYJQsVeaJY3pXKVKZdD60CE0wjlDenNANGcOOgZZ8pdpX8Xd9PVwcSrWz9ikJEWRRuzjfM="
     },
     {
-     "iv": "o21pERRvXekDQ28M",
-     "ct": "bQFs0sCnS/yF7sGFZz9EvAdyC1jQXRwDxRjQpWkypTcH5nx39NINIucfZ9zqZaw6nwQM0qRMukrQI3tQdRTSyh7XzBX6bEMovUiwXlgCZ41fGYbIVEIxcjZPU3Jms4jzV+wzWWmBRTgYIlQwh5Vs02Q="
+     "iv": "1wtjhdBBP/9p5O92",
+     "ct": "Jafkn/18WDhKX7SC0+p8nFgltb3t7s+8AN/0+C8zSQ7FeOoBRc73+P+bq6wNRk7dcgGEJfQmU5Sv/qMBOWmCD9o5tJl0X/4QAeoqfm20B9aY8bDeQ3Zk+16dGIodbSsCUnFNDLkDHpc9kP1RyHkY32o="
     }
    ]
   },
   {
    "id": "battle1",
    "title": "1戦目",
-   "prompt": "敵をすべて倒せる行動を選べ。",
+   "prompt": "トイトイ\nHP：3500\nMP：6",
    "hints": [
     "ヒヨリが攻撃してくる前に倒さないと、耐えきれない。",
     "リーチの後の攻撃は威力が2倍になる。"
    ],
    "locks": [
     {
-     "iv": "wkGdUDxb7Z82S0Oo",
-     "ct": "gxW4CMafqhkJRZ0XlMhAPcRmuH/BZsdQX/ba1ZuW411nGifbReONyunbZn1/4LYW6NeDZsrzpV6aPOLu74b73L74yhu5NZo+Bf+sOaBjNYARgxVb7VKXg75hYIquQK/g/CEKYUeQcZKvhzxNeHs="
+     "iv": "lgNVrhkSvHyv7kAw",
+     "ct": "G4MHYpZzZPUkh6d2GED9EOsS12XJGccXE6dNZG5CmdhE+Hfzyen99o+sulMfK/PMtN41kyDwGgKT2jDFVfBpllQiNx4qqKnZ8/oLDDFonm/T1X0500OJEv1/cm0aotCrttRzlSn3dt5tI6UIWxc="
     }
    ],
    "steps": [
