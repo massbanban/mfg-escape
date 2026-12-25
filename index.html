@@ -77,8 +77,8 @@
 <body>
 <main id="app"><div class="card">読み込み中…</div></main>
 
-<script src="data.js?v=202612251956"></script>
-<script src="judge-core.js?v=202612251956"></script>
+<script src="data.js?v=202612252000"></script>
+<script src="judge-core.js?v=202612252000"></script>
 <script>
 (function () {
   "use strict";
@@ -124,14 +124,15 @@
   }
 
   // プルダウン式：options がある欄は選択肢、ない欄は相手の行動などの表示だけ
-  // options の要素は文字列、または { "label": "ピンフ", "targets": ["ヒヨリ", ...] }（選ぶと対象のプルダウンが出る）
+  // options の要素は文字列、または { "label": "ピンフ", "desc": "説明", "targets": ["ヒヨリ", ...] }
+  //   desc はプルダウンに「ピンフ：説明」と表示。targets があると選んだときに対象のプルダウンが出る
   const optLabel = (o) => (typeof o === "string" ? o : o.label);
   function stepsHtml(steps) {
     return `<div class="steps">` + steps.map((st, i) => {
       const box = st.options
         ? `<div class="step" data-i="${i}"><div class="who">${esc(st.label)}</div>
              <select class="sel"><option value="">えらんでください</option>
-             ${st.options.map((o) => `<option>${esc(optLabel(o))}</option>`).join("")}</select>
+             ${st.options.map((o) => `<option value="${esc(optLabel(o))}">${esc(optLabel(o))}${o.desc ? "：" + esc(o.desc) : ""}</option>`).join("")}</select>
              <div class="target"></div></div>`
         : `<div class="step enemy"><span>${esc(st.label)}</span>${st.damage != null ? `<span class="dmg">${esc(st.damage)} ダメージ</span>` : ""}</div>`;
       return (i ? `<div class="arrow">▼</div>` : "") + box;
