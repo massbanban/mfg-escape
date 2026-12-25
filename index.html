@@ -67,6 +67,8 @@
   .step .who { font-size: 15px; color: var(--accent); margin-bottom: 8px; }
   .step .who::before { content: "▶ "; }
   .step .target { margin-top: 8px; }
+  .step .target .desc { color: var(--muted); font-size: 15px; margin-bottom: 8px; }
+  .step .sel { font-size: 17px; }
   .step.enemy { border-style: dashed; color: var(--muted); display: flex; justify-content: space-between; font-size: 16px; }
   .step.enemy .dmg { color: var(--ng); }
   .arrow { text-align: center; color: var(--muted); line-height: 1.5; }
@@ -77,8 +79,8 @@
 <body>
 <main id="app"><div class="card">読み込み中…</div></main>
 
-<script src="data.js?v=202612252000"></script>
-<script src="judge-core.js?v=202612252000"></script>
+<script src="data.js?v=202612252001"></script>
+<script src="judge-core.js?v=202612252001"></script>
 <script>
 (function () {
   "use strict";
@@ -144,9 +146,10 @@
       const st = steps[+el.dataset.i], sel = el.querySelector(".sel"), tg = el.querySelector(".target");
       sel.addEventListener("change", () => {
         const o = st.options.find((x) => optLabel(x) === sel.value);
-        tg.innerHTML = o && o.targets
+        // 選んだ技の説明は、プルダウンが狭くて切れるので下にも全文を出す
+        tg.innerHTML = (o && o.desc ? `<div class="desc">${esc(o.desc)}</div>` : "") + (o && o.targets
           ? `<select class="tsel"><option value="">だれに？</option>${o.targets.map((t) => `<option>${esc(t)}</option>`).join("")}</select>`
-          : "";
+          : "");
       });
     });
   }
