@@ -88,7 +88,7 @@
   const save = () => { try { localStorage.setItem(STORE, JSON.stringify(cleared)); } catch (e) {} };
 
   // URLは ?q=1 形式（#q-1 形式でも可）
-  function render() {
+  function render(retry) {
   const qid = new URLSearchParams(location.search).get("q") ||
               (location.hash.match(/^#q-(.+)$/) || [])[1];
   const q = D.questions.find((x) => x.id === qid);
@@ -115,7 +115,10 @@
     app.innerHTML = `<div class="card clear"><div class="label">${esc(q.title)}</div>
       <div class="big">正 解</div>
       <div class="msg">${esc(res.message)}</div>
-      ${nextLink(res.next)}</div>${foot()}`;
+      ${nextLink(res.next)}
+      <button class="sub" id="back">問題にもどる</button></div>${foot()}`;
+    // 正解の記録は残したまま、問題の画面をもう一度出す
+    document.getElementById("back").addEventListener("click", () => render(true));
   }
 
   // プルダウン式：options がある欄は選択肢、ない欄は相手の行動などの表示だけ
@@ -156,7 +159,7 @@
   }
 
   // 一度正解した謎は、もう一度開いても正解画面を出す（同じ端末のみ）
-  if (cleared[q.id]) { showClear(cleared[q.id]); return; }
+  if (cleared[q.id] && !retry) { showClear(cleared[q.id]); return; }
 
   app.innerHTML = `<div class="card">
       <div class="label">${esc(q.title)}</div>
@@ -211,7 +214,7 @@
   });
   }
   render();
-  window.addEventListener("hashchange", render);
+  window.addEventListener("hashchange", () => render());
 })();
 </script>
 </body>
