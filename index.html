@@ -43,6 +43,15 @@
     display: block; margin-top: 18px; padding: 14px; border-radius: 10px; text-decoration: none;
     background: var(--accent); color: #1a1408; font-weight: bold; font-size: 18px;
   }
+  .steps { margin: 0 0 4px; }
+  .step { background: #0e0c13; border: 1px solid #ffffff30; border-radius: 10px; padding: 10px 12px; }
+  .step .who { font-size: 14px; color: var(--muted); margin-bottom: 6px; }
+  .step.enemy { border-style: dashed; color: var(--muted); font-size: 16px; }
+  .step select {
+    width: 100%; font-size: 18px; padding: 10px; border-radius: 8px; border: 1px solid #ffffff30;
+    background: var(--panel); color: var(--text); font-family: inherit;
+  }
+  .arrow { text-align: center; color: var(--muted); line-height: 1.6; }
   .hint { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.7; }
   .foot { text-align: center; color: var(--muted); font-size: 13px; margin-top: 16px; }
 </style>
@@ -93,15 +102,27 @@
       ${nextLink(res.next)}</div>${foot()}`;
   }
 
+  // プルダウン式：steps の options がある欄は選択肢、ない欄は相手の行動などの表示だけ
+  function stepsHtml(steps) {
+    return `<div class="steps">` + steps.map((st, i) => {
+      const box = st.options
+        ? `<div class="step"><div class="who">${esc(st.label)}</div>
+             <select class="sel"><option value="">選んでください</option>
+             ${st.options.map((o) => `<option>${esc(o)}</option>`).join("")}</select></div>`
+        : `<div class="step enemy">${esc(st.label)}</div>`;
+      return (i ? `<div class="arrow">↓</div>` : "") + box;
+    }).join("") + `</div>`;
+  }
+
   // 一度正解した謎は、もう一度開いても正解画面を出す（同じ端末のみ）
   if (cleared[q.id]) { showClear(cleared[q.id]); return; }
 
   app.innerHTML = `<div class="card">
       <div class="label">${esc(q.title)}</div>
-      <h1>答えは？</h1>
+      <h1>${q.steps ? "行動を選べ" : "答えは？"}</h1>
       ${q.prompt ? `<p class="prompt">${esc(q.prompt)}</p>` : ""}
       <form id="f" autocomplete="off">
-        <input id="a" placeholder="ここに答えを入力" autocapitalize="off" spellcheck="false">
+        ${q.steps ? stepsHtml(q.steps) : `<input id="a" placeholder="ここに答えを入力" autocapitalize="off" spellcheck="false">`}
         <button id="b">判定する</button>
       </form>
       <div class="result" id="r"></div>
@@ -110,12 +131,23 @@
 
   const form = document.getElementById("f"), input = document.getElementById("a"),
         btn = document.getElementById("b"), out = document.getElementById("r");
+  const sels = [...document.querySelectorAll(".sel")];
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    if (!input.value.trim()) return;
+    let answer;
+    if (q.steps) {
+      if (sels.some((s) => !s.value)) {
+        void out.offsetWidth; out.className = "result ng"; out.textContent = "すべての行動を選んでください。";
+        return;
+      }
+      answer = sels.map((s) => s.value).join("|"); // 例：ピンフ→ヒヨリ|リーチ|トイトイホー
+    } else {
+      if (!input.value.trim()) return;
+      answer = input.value;
+    }
     btn.disabled = true; out.className = "result"; out.textContent = "判定中…";
-    const res = await JudgeCore.check(input.value, q, D.salt, D.iterations);
+    const res = await JudgeCore.check(answer, q, D.salt, D.iterations);
     btn.disabled = false;
     if (res) {
       cleared[q.id] = res;
@@ -124,7 +156,7 @@
     } else {
       void out.offsetWidth; // アニメーションを毎回再生
       out.className = "result ng"; out.textContent = "……違うようだ。";
-      input.select();
+      if (input) input.select();
     }
   });
 

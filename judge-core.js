@@ -57,7 +57,10 @@
       const j = Math.floor(Math.random() * (i + 1));
       [locks[i], locks[j]] = [locks[j], locks[i]];
     }
-    return { id: String(q.id), title: q.title || "", prompt: q.prompt || "", hints: q.hints || [], locks };
+    const out = { id: String(q.id), title: q.title || "", prompt: q.prompt || "", hints: q.hints || [], locks };
+    // プルダウン式の問題：steps（行動の欄）は答えではないので平文のまま渡す
+    if (Array.isArray(q.steps)) out.steps = q.steps;
+    return out;
   }
 
   // 判定ページ用：正解ならメッセージ、不正解なら null

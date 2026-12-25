@@ -13,16 +13,16 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "UzU6M6vZdq8lyvsL",
-     "ct": "PJTeK2kkLvx3xt8Z8HkC97VtZZazKHuBAXp+uadaQDJJBxAw3d9gYJtwcRjE4roUxURIeqrdtVN1aP/3G4pIlVlnFtIEbmEVBgyMCKsnWL0aJRNj7rDb3zKS7nYuF5sKKU0jIixB"
+     "iv": "YDJ95Nej6IiGTgFO",
+     "ct": "VXpoH4F2rrOj4y4YXId5IQqW7EBpKd8ZDhIdqtqrAd2xSFLqAg8vzJ6nauyM2JjG07Qyujs+TxhIcmtMG0l6whSzraMYgp50oRzUQ7G/G1l9A8bC9FT9aUl9KoN8FZ6LKugVKlrA"
     },
     {
-     "iv": "oYxHck6VUY1SeJZi",
-     "ct": "yHaPA6IWaV06ELE/Z/qCwE0L9E5qdW7jKrB6jwLwS+spqw8psLE+/tuskY+S/PPEWKbog7pT06If1WZJJVNFYNStwhxLRCJcZhEr8VsB9ueSmNx3R1R5xvw22xgMb6/1rrbdahiV"
+     "iv": "NrYP+AIodibfPwsD",
+     "ct": "koe0jGg4QeIOQdA/jE4UTJZCRTDSfkptlmGisubqOdwNPnZXoNVGGbJ5ZNSO+0D/FU5oPlwJsgZbh/ZSKsq2cKrAh3Dhjnbn1xNNgyxm2lD+RX/9U+7zwnmHL+Q44FnT3cFM+tVQ"
     },
     {
-     "iv": "LzkwB9c6AB3gnI23",
-     "ct": "GGxXaFJPFDT5SvVE+CcIm6Il7BhmyvnPbOaThXkx4HAIVT21/t7LSB8K4c6/puLSJEIse7CnujlYwAjHZ3aRLU4mzZE3n3UDWJ1MRdewEvtD9V57RQwOTKi84l6xZiTVqbHQXcC7"
+     "iv": "enCMcQkBI3zbDmaS",
+     "ct": "9B5fH56alRqVgEcOb0f0uEMzARyCwHT4udWJYNz7bi0YfdjfHQEhCAiukISqD+KvtZSMraMhkWhUWlo3n9defI0gPUgTGxtq7Z70kHFm2vLWeFuKh+VB95sabaAUtt99bVrWhjF3"
     }
    ]
   },
@@ -36,12 +36,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "cSXEYH0J1HsJ229E",
-     "ct": "dEFMTKuAAtOIm+yhmDFKjQzuSJ2DHX0w/Gxn2vW7vA8cDl52W5ESYTZDJpLtVSdyrpNoC3E6Na3h9Rl/h7oFLc3CLSnRGByHDxBQHL3NPLsBbusHq86aA3Gy5GXxvkY3a98WPQPCXf/hTKXpN3vN"
+     "iv": "rQqWMC29YqP1QE0Y",
+     "ct": "3h9KMRZ3QtgYSn7xQMUAXIE+4dVuN2yqe6nCFmBo6qOrnC0f9CR69xp4I1JC626r3gWsRmlIZFJK+OKZEJTnJ4kdPcevCZRGk2hA80Snuz8P+4Uyx+ELO33fb5lZmqmCbA50u/2EUinvvDT5lxCp"
     },
     {
-     "iv": "KFGBSS5GVJMOuIt8",
-     "ct": "l0lH1zBz7vS8Qfh2HXLHjAiykwatL4tSBk0aBjpYP28SZcuP64ECSU11NRVSL6l3Z5K07kT+/7KWza0ax7mfy+A1Z8WsXrmnRBeCvAGzcbSSG6maOhBeHb6+WuCASMWDI350MvDMHq2QQdu/Pa80"
+     "iv": "LeV9hhpRbAqfXjID",
+     "ct": "TCxwKlI5uZGWrxuk5ft3EclTGTWHD1Q85uktRxKc5K5BITfNVixWwDhJaMYCN8/Zfq10YNFSsb0d4jpLWygksfVvQ74185GBmvxtbAGY1MI9bI9paXAOVS/ZUL2VxijW/hHhTcVFKUbd7kJKYxWH"
     }
    ]
   },
@@ -52,8 +52,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "vextHQbQs6L+BUbf",
-     "ct": "gwWSffCr1dw9cRuKcDKNiSXovBMj1hvJK4qriCOZDe167NSzw7wACsyaGassNbCRr4VikbljHnqFf7e58OnqcQsiI2AzmHHrHPqKho82L+45gLSeXkT6MU+S5yBkAxVmZ4M/UmrtC8JlZxZgeQ+dGGRHUZY="
+     "iv": "x0aJze2CX/Qa0F2c",
+     "ct": "DqsO3Dvck8yO37jJVxUpHyOM1fmT3+DtPs5DsvAjOJv8DEHCoPHmlEYVhTGBFzWbKmzajz2NZluk4QXuASienKQ3fQOQvgzAkeZN8jj9iJ+fZRnKy7HB3/v4ycs7iUKsH4JXAIj8sxKX/5ltINyjPl2pTVI="
     }
    ]
   },
@@ -66,12 +66,68 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "aOhyr+dLLC6kh4R4",
-     "ct": "Vx/U0k4NfnWxOq3HnlqTXI1Pgn+fAiWkXfakXAL6BxEWf9ev2NvhYLx7miBE2gpNdMZfSTySIz7QCu02tovIEZ54xz25w8/lclLumRjq7lmUUWJBy94vbJJZaAyVbwxZinZf/twmEWxUQPgRUV/3Smw="
+     "iv": "75AjLlNuXHERuWsH",
+     "ct": "rrqRP/FAFCXKxLm5OYmvbydDoT9u6/StOGKz2GxO0/2qys6Zz/zzgm67u67nUNM3VBdhc51Kx1+I60Qh0WOmXIT1C4DnHjde9k5wP6qediNAHLzA/wfuvn9zae3EZfbhtPDsGArIhYW/MxPflW9hsNc="
     },
     {
-     "iv": "3idcTm+mmN7IqfEU",
-     "ct": "Md9zyTewcVjhpif/p5S7w6SLIgSpkvuOMwc5FgzvDdczGSRour6Q3QrbrZXcpkNQlQG2tP13Z12ovaCMJGnZEByIvMG0qyXvrtrHiNP92UNP6aEF9sAiUyQn80kTZua2Lj26GulB0KjpIq2s+5girWw="
+     "iv": "yMxLrdhBTdbr+S7W",
+     "ct": "TqBP8sfQCClwE0FunlgvH1n8hR8a++0roXU9WfnfS6Vlu/i7CCS1SMrC+4rCOHNeXSNA/94Uvw1P3r9mPXflLKg2oVHY1CPuxjOmq8/Wd6yabsZbEasTXGK3UJLXLF1hqx7QSRrM7LhaNst6t9j7CTc="
+    }
+   ]
+  },
+  {
+   "id": "battle1",
+   "title": "1戦目",
+   "prompt": "敵をすべて倒せる行動を選べ。",
+   "hints": [
+    "ヒヨリが攻撃してくる前に倒さないと、耐えきれない。",
+    "リーチの後の攻撃は威力が2倍になる。"
+   ],
+   "locks": [
+    {
+     "iv": "HRxmem1l8xZsTbHr",
+     "ct": "sWyZBv82PXvopwhswRkp6u3BOM+2dgbPNuVdpCt48aWmt9rX3FquPiQ6IUj/Pa8uN2+x0iDrs7I0DC6mfS/oeEXOzziOwGQjcFVeMR3EiYIkaUJY0sBw0+OfqOxO9SeqaiJjLD6fgKQGE9eOxIA="
+    }
+   ],
+   "steps": [
+    {
+     "label": "自分の行動①",
+     "options": [
+      "リーチ",
+      "ピンフ → ヒヨリ",
+      "ピンフ → イッパツ",
+      "ピンフ → ハンニバル",
+      "トイトイホー"
+     ]
+    },
+    {
+     "label": "自分の行動②",
+     "options": [
+      "リーチ",
+      "ピンフ → ヒヨリ",
+      "ピンフ → イッパツ",
+      "ピンフ → ハンニバル",
+      "トイトイホー"
+     ]
+    },
+    {
+     "label": "ヒヨリの攻撃"
+    },
+    {
+     "label": "ハンニバルの攻撃"
+    },
+    {
+     "label": "自分の行動③",
+     "options": [
+      "リーチ",
+      "ピンフ → ヒヨリ",
+      "ピンフ → イッパツ",
+      "ピンフ → ハンニバル",
+      "トイトイホー"
+     ]
+    },
+    {
+     "label": "イッパツの攻撃"
     }
    ]
   }
