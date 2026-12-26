@@ -13,16 +13,16 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "Wg9JmCmz5/pGM0rS",
-     "ct": "SHtZPZFJnPRvqiRlm615b+525+E0wqgIfSWso8U/Eu4vYlT5Rk4+UfkscYUoYmIbY7+RIDPXmqQ3Bp8S8+eSBMLuvazW+mgNjU19f5DwWwf9Df2zdi0g59QPoqfCJGrbSu7T5sOv"
+     "iv": "AhtlmmMvAAAaW6yW",
+     "ct": "sMs98V8/+5D6++Y/Lmus/x8siT1JgYsCzEarF4j/DkBLCYgGtpjOhtNmwf+qooUZImDst1UXkpefV5EPf6uu2V6RLRC8hWToPg80mQOmO3PlcYlnVM4RSxC0u2k8Z9LWP+nNNjGr"
     },
     {
-     "iv": "soJqNIN7sHpXetL4",
-     "ct": "G7+qra/T63eLrjkzwTSmlrIFexh5AL9tHjPaqQVpuPajOeb6+BSzVU6djvoOjDXI4J6pw7V8rL2ujmyP7o9Jpf/XeRUGxsVKpPZWgI/xEo7g+htCw1bld0wc0NNX0zwK/qOR75rz"
+     "iv": "ihB+/uyvBGGxBZ2n",
+     "ct": "hR1x3kbgxIx32UPl8+zyx70LJMHLIHBROtTfaMEeFbqnBimi2cgmwJaEt3EsjrgBwOTXetDqv1jRVVViMhyRvPxCvq8oiBpjylvj3HOMyuJty332kmWxqBZTyorCy4MZNf+kwTMY"
     },
     {
-     "iv": "AGOW2e2GMDKUaDq9",
-     "ct": "4hNhzbrduwFaYUCDqqASuIA6J1fAlegkXjVHWk2zyj6XSrSM9P2f1zwhdYH8I4JVzVho00O/MYuACahSN6k7vK61Q9UcL03ahXqfZ+ZS5GOG+xLD3B2kYdV0z6rN9j7IMOk8cSF1"
+     "iv": "R3JGPrUkMADOzrEj",
+     "ct": "UInynapycVnKfAPs9HjHhcIUam2ENyDjEOGSUyxoJcimODBiCLbM6XI1hRhN5VXLGO994UE9Lv0etJxrhlGT+KVSm7V+k3QfGG6WwktzqxlM+IGy38l6JdmPc/XJIEqS1KUtwml8"
     }
    ]
   },
@@ -36,12 +36,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "sEAGgBU72LML/vfL",
-     "ct": "TYdi7OQ0y93LSnONkyWw3gmTZTrl0Rv2xNoQTobv5TscBwo1oARYBph/d4lQ8eHMaO+TFlb1VzWV6UyxsdVlGOKYRXsCNS8379z0mCw8w4pfpsXUVAgTKbnKJx3Fqto1o9mLb0LpD8qKCn0BAxi8"
+     "iv": "vQ9PaTYX/VVX1UDB",
+     "ct": "sx0InmoioXt8qQtk8DzsPDAm5tlQhLu4HmcHKH97UoqRY0Y2ciyrOy6l929B98YZnVwhSiYxrOR9Bl4UF8BrSNeN9MKeuhd8TOKXQSlu4WwGGiv/qIu7MyTfAqMnopkITG/d/Ss0Y5ROzx/mcBQG"
     },
     {
-     "iv": "Ka8fxiYA1MhfwfP5",
-     "ct": "5Rx/zbd88eiqY0XR4GXfvkmVZH1jJvn+DtsLtLn4+/XUdiutNabBsJkzvtBtSuVHI7OkwB/NbqAdRBSZowDCV689weGM2QUw9Iqj7qr5LOZhpD5mdZWJNdEIWqHWFaVHvFnbLbV0khm5h2hB9jlA"
+     "iv": "NMCsjHTu8v7+gG06",
+     "ct": "laZqHvm3fWuQus6XZSL0qx/aSnNhEnPbSX23e5ET8PZ4PxE9UhsnINa5p42hfNHscapZfewG6AdntScxJ/H9dRKUKN7y+bDkYrv3lTUSqtzmNJEi6FFguKHfTaXZm8mnR1nTmGNSc8oB4VsOow8a"
     }
    ]
   },
@@ -52,8 +52,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "kaZ6EdPZMjY2pmdW",
-     "ct": "bjfnQRVzmMu7UzhRm/uLgdxt+nVvlSGQurvOZCTJdTBDeRtI+pMb4T6NOS3eIpJM4Px6IESePrwTmquSGKoyw4ecEXEgNOgnh4B58kXRHkPHZwEpMOjjwotL2076V3euLC2Ypwq+FmHzRynGxP5OO+1PoKc="
+     "iv": "nudPSn+No1SOWQlf",
+     "ct": "dLM6i8llMJlO36ZjlDLUMq9hz2jKScGxr4a8xEIcOD5Rx07O7oSCsKXwUsR4WEaYM7bBo0PnGUiGK4XLnNMJBl3z5cmJFV3jMCKFzaXNvhuSDgnAvXxGBId1XWsRBYbcXGQgCUH+2n0OAlwtAsuHw52bNWg="
     }
    ]
   },
@@ -66,12 +66,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "2O0D//dNb/U9s/nx",
-     "ct": "XyZDo9W9Thx4AOjFLQD+rrRW3G+H4bhIL9HXYLxhlifddmSSGUnW2N5PKgo7uku9ZSwVv341PSZWo6bNPqp5LkxgKKX4OI4HKXYDE6qfVoDFIukQdVxZkDr06qgBFPtzaM7eXkWBjzyAgmnq0QUDZdU="
+     "iv": "gEwmoNZ+/1O8sNSH",
+     "ct": "YTVzr0zzcWc5prlujIAQg35N+Q5dR9PZbIu+wbfob3t5/qNyPRJ3AxhMfuqR2eCv0Tvv4bQtGRbW5TZScK4iKi8/sAzbZ/uHvuyg4FZD5LDZn7nQILZylWILBPPnMp3Z2Ea76skI74+sDLSpZuWIi0w="
     },
     {
-     "iv": "aqAWbEU53jrFrrL1",
-     "ct": "Vapo7OGhspQixrUJUuabfafjUt0TBkoczCF/LCfnX06jOcn8bTA633L0wXPlGKuTjouf5SZ+ylGY+dknxkjcdmDRZB/V9mFT/38iYRSsmPBnX3/xy0H0ksfYDTSV4Gl3tiBBTLPs5JprgXRAvHl6vaU="
+     "iv": "Do7pumUW7vWI4+fc",
+     "ct": "ZKI61IQt6mxO8GPNDAgwt9MEMWTfkPAJ5ZU7DW9gjdfCYi826OpLIxbWLH8FNqLxTPi68GZ961aGNAkBRCVNmN7UkhG0rWfgJp78d8JRL9ZdZ5vgbO6EOSMl1n1OmLjxB72hLnJ9zYZbuTvL1phYwlk="
     }
    ]
   },
@@ -82,8 +82,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "63ky6HW1Ws7dpmnK",
-     "ct": "PkaZuLiRzgc4BAAj8+GWc55pkSphx0YA8cxO47698iyAKiOZVQCavXhIW54j/dVZRgTcZcaZgZqY24SMUm14QaLlH1tPuyc2kN/pQvqyx+aMBjcUloe/Lc/FDFlYuLStYIG4k01qTNZD5covJmJ7RLTDNGyrNN3sXx/CsZuSViQtYKqF0yt+ItARAwS+9YLBOlNdg4wo42ZEGiJiTPNTorwoRumxKEI7HWI="
+     "iv": "wTZVNFlEZxGZzrXs",
+     "ct": "HtkSkNiLrLcQ8gPEzGG4O/J4t7Lc+Ur/ysbsDJPaXnkF0bjdqs92XWQad7YHcthKQPM3M2UoIfyzd5bYc55Io4d6L14YMRp1B30U/WgJJY0/Y6ZKBTZ3qEHJgHv/ql4htX8t4knv2ljbRFju56u5AAr12xNFlgZcbxmloDJ5dQQeS86ys05PegXngspScJm+2T6Khhq8dlCTeFwV/j6Thk4Tbb5K/ObgKpY="
     }
    ],
    "tilePick": [
@@ -102,8 +102,8 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "aSXQtlEqVCwK66lL",
-     "ct": "mm31GnaUHfiZ4NjyBCqWe3xBT2IHWgqB4q7ai78AOIroannfOSBXxNCXYOjDICjdl7FAcko+6aevyquHAtMciN+j8BwfXrv5QOZnevF3MPvdApsDM8H+0ErOcvDxtBtOkAMreR98Lx0uUldcw08="
+     "iv": "brDGxfLoMKt2NH/k",
+     "ct": "+lpsixRbj1KLfYnI5iptprZAX3F0eYiL3XeiIvyO6uee7THXcqcM9HiIMnSBvCg0dD+1muWTvu97m3/aH3BWeQ9soS/3skq/lvhHRGYTBCqPBLICePlyGKcaTEwnYWyWV/PHjE+Ib0NXAOH2GAc379m9olrdGk89PUdOR7EOio3asdk="
     }
    ],
    "steps": [
@@ -188,14 +188,30 @@ window.ESCAPE_DATA = {
    ]
   },
   {
+   "id": "nazo-after1",
+   "title": "謎1・2",
+   "prompt": "それぞれの謎の答えを入力せよ。",
+   "hints": [],
+   "locks": [
+    {
+     "iv": "TZAfD/FEsaIZ6pJX",
+     "ct": "u1ffADWGk/63ExJ5nHm7VVKMAwnHSL0nJHYv9Na+eYtM+gZlQhN7DipZaSrM0H+Jbk9ru7QZfYbIbthBXhucbSoFmgC3SsGIEAU+pXvCoHLQuCnEj9seicyVWHFjCI7YT72aOiGGmRhhEZnfDBnSfZ+rs/uyp+L/H4JvTdSi3EyIAt6xaSYB6oGfoIff1kOkftHN6MdDT7uVDqVxfsGbN7yOxmjHhTwQu30="
+    }
+   ],
+   "textFields": [
+    "謎1",
+    "謎2"
+   ]
+  },
+  {
    "id": "battle2",
    "title": "2戦目",
    "prompt": "トイトイ\nHP：7500\nMP：20",
    "hints": [],
    "locks": [
     {
-     "iv": "+y6k/neOc+3RtTwm",
-     "ct": "yC8g28XJVblaxAXX63BdfLBncnfkXv7iyaOil7VjAtib8qMyNUNL0hQbVU29Egn8EBubC38IcDI1dXPjrLcyavq2aKfZjG74a1Gd+IxC8Y9YKObYqQl1BJdvoU5yOUETflBsqe+VsBRoUzPqQ2w="
+     "iv": "PX8rV7g65TF5OgZG",
+     "ct": "yDH20V6lO8pph3tefWqrXMZbkyzM8eC825FN+5CsfMLYsURrwL8APO3+2ZnWj4ORn8XwI7aobfmypiKvuvIYhFMeHzO5gdjoMlcQblOdsmeZFS4iLTV1HHiD2mVYyom2uJl55gtxysTcOF6TFKI="
     }
    ],
    "steps": [

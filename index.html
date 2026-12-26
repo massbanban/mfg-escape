@@ -94,8 +94,8 @@
 <body>
 <main id="app"><div class="card">読み込み中…</div></main>
 
-<script src="data.js?v=202612260132"></script>
-<script src="judge-core.js?v=202612260132"></script>
+<script src="data.js?v=202612260210"></script>
+<script src="judge-core.js?v=202612260210"></script>
 <script>
 (function () {
   "use strict";
@@ -221,6 +221,8 @@
       <form id="f" autocomplete="off">
         ${q.steps ? stepsHtml(q.steps)
           : q.tilePick ? pickHtml(q.tilePick)
+          : q.textFields ? q.textFields.map((l) => `<div class="pick"><div class="row"><div class="who">${esc(l)}</div></div>
+              <input class="tf" placeholder="答えを入力" autocapitalize="off" spellcheck="false" style="margin-top:8px"></div>`).join("")
           : `<input id="a" placeholder="ここに答えを入力" autocapitalize="off" spellcheck="false">`}
         <button id="b">判定する</button>
       </form>
@@ -249,6 +251,13 @@
         return;
       }
       answer = picked.join("|"); // 例：pin5|man5|sou5
+    } else if (q.textFields) {
+      const tfs = [...document.querySelectorAll(".tf")].map((x) => x.value.trim());
+      if (tfs.some((v) => !v)) {
+        void out.offsetWidth; out.className = "result ng"; out.textContent = "すべての答えを入力してください。";
+        return;
+      }
+      answer = tfs.join("|"); // 例：チーズ|サラミ（表記ゆれは欄ごとにそろえてから判定）
     } else {
       if (!input.value.trim()) return;
       answer = input.value;

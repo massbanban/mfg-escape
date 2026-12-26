@@ -62,6 +62,8 @@
     if (Array.isArray(q.steps)) out.steps = q.steps;
     // 牌をタッチで選ぶ問題：tilePick（欄の名前の一覧）も答えではないので平文で渡す
     if (Array.isArray(q.tilePick)) out.tilePick = q.tilePick;
+    // 複数の答えを文字で入力する問題：textFields（欄の名前の一覧）
+    if (Array.isArray(q.textFields)) out.textFields = q.textFields;
     return out;
   }
 
