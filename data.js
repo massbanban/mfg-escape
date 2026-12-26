@@ -190,12 +190,12 @@ window.ESCAPE_DATA = {
   {
    "id": "battle2",
    "title": "2戦目",
-   "prompt": "トイトイ\nHP：7500\nMP：10",
+   "prompt": "トイトイ\nHP：7500\nMP：20",
    "hints": [],
    "locks": [
     {
-     "iv": "01Btuc0h/k/vUaug",
-     "ct": "fW5jOZVfCsTJComu2+QUronCDFg1pUp2HxgUWg0Evkh0yyVY1Hp3ApVmqYgnntNdUFmcp9tO40jvFkUEqq4F5r8ufvQORV1wDj7QTqetyPWXM6bXRbMqi2lnCvO73R8D883AmjsmWOB3Tn8RAlM="
+     "iv": "+y6k/neOc+3RtTwm",
+     "ct": "yC8g28XJVblaxAXX63BdfLBncnfkXv7iyaOil7VjAtib8qMyNUNL0hQbVU29Egn8EBubC38IcDI1dXPjrLcyavq2aKfZjG74a1Gd+IxC8Y9YKObYqQl1BJdvoU5yOUETflBsqe+VsBRoUzPqQ2w="
     }
    ],
    "steps": [
@@ -220,7 +220,7 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "スーアンコ",
-       "desc": "MP消費8、単体に6000ダメージ 与えたダメージ分、自分のHP回復",
+       "desc": "MP消費8、単体に24000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
        "targets": [
         "漆黒の翼",
         "残酷な小鬼"
@@ -249,7 +249,7 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "スーアンコ",
-       "desc": "MP消費8、単体に6000ダメージ 与えたダメージ分、自分のHP回復",
+       "desc": "MP消費8、単体に24000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
        "targets": [
         "漆黒の翼",
         "残酷な小鬼"
@@ -282,7 +282,7 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "スーアンコ",
-       "desc": "MP消費8、単体に6000ダメージ 与えたダメージ分、自分のHP回復",
+       "desc": "MP消費8、単体に24000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
        "targets": [
         "漆黒の翼",
         "残酷な小鬼"
@@ -315,7 +315,7 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "スーアンコ",
-       "desc": "MP消費8、単体に6000ダメージ 与えたダメージ分、自分のHP回復",
+       "desc": "MP消費8、単体に24000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
        "targets": [
         "漆黒の翼",
         "残酷な小鬼"
