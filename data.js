@@ -13,16 +13,16 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "xiWmijRcoVrvic9a",
-     "ct": "97Meeo9VCgpVphWQarHFems0R0IDXdXgro6wBmo4QORD8qtQe2JJ3bJO6hItz+xGc9xpAUZWJhOHObA7/pXSwl9RtfpS9/FrXgiyRe8qtnNVZfycDVb4ff5AHGNCwxhGf+w9vlpN"
+     "iv": "JrrgSMn+0wSZLJns",
+     "ct": "kZnjcuk2RtcxZOmnMFkFFgPqHjFXfnL4cei6StmSSnKRs5vRM1h3csIf+yo0UG0j22/4U7qnd90h/0B6QdLAq27V/NF274+AV5Z5PWW+dNwz3u5G1jodIg02XY/iVAShGHMo1Vk1"
     },
     {
-     "iv": "SS2YB3/DBSzXXKTG",
-     "ct": "q+E0fNrEtxiVb0KGKHKPeJI6aXgFOE+bvhhKByiPc6obL+N6tKcpywP+RwfE7HmV0OZQDEFV9/kpiLBjSJwYMM9FUjHZde9N2b5vh0OGg/JcO4JhUX/I+yIigcM36gc/eixooTDy"
+     "iv": "Fgv2D2UReGf1bYXv",
+     "ct": "NpgrhwGpLb/8d8voX3ZCStgf3z3ti7hagRPChIfZCKUrPQRqaxvmcYU3/CHK3E81eBCgyu+nOARHZWao4km9LPtr+dPkNF+TAkk0OpqLE4fjM2PMXESjkbwD4ebV2coacE6Jv2r0"
     },
     {
-     "iv": "B43jE/6ahznhzhyZ",
-     "ct": "FgwI5fMRIYEFvg91KcbQ17BYRzOPm6dDzfZelK0508sEn0vg+6UbPu+P7Xkf+uP1SWktpvmjOa0g8RuEBCGW23CfUv+kjGFYUeqh7DwyRgf940pMnM+oELCx5aNyE6x3XLt9u4pD"
+     "iv": "IdZZfODGtglkSUIo",
+     "ct": "iMa+iZduoUhSylzweJaBqnpjPti93IuGzgzgetYRrLyXlzyCYeBDdJM79Dk2L2svsX2TZL2bavm84SgVWoh6/Y57wwH9exqukyuzEAaVRN23OhfhJgUGf7lt9NT3aORw14ER8YOH"
     }
    ]
   },
@@ -36,12 +36,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "fB901rXyu+jG/Cyl",
-     "ct": "jkqdrLdlFn/bfa9dMlJDyXrXuA6gEkiraKBAra3QXrsV7t3JD1/bIch8bcNz+MAN5WrEGJdgT6LoBTpSvjM2rE174XWW507oMJI6M6kTxYrYApQbjO91B/dzzJzDv1oNaPucExpTdHe51LgmyqMW"
+     "iv": "mqbw5Aqu9irb10HR",
+     "ct": "WA0jQdYoLz6bTZDD5ZgclTmWn6ZUoZz5ggTHlgfjTk1qBrO/+MAS5uY9Rr0P8e6ar7VuO3bfbUw25UO/MOCTgutA6S2MgNqad3RlLTNqMjorZdl8xEnELOJHYpb81pOYCXPcpD89aVlVzZtdf9Jh"
     },
     {
-     "iv": "7wg/UJvtwdFA/QKO",
-     "ct": "zbsZuOm1CWLXHChJJeXx0xFktwqKUPQ/WlQHox/OP12DiHoHMmGWuOCwbdglN+ALfaHUEjIpihsSpt12iI1JRGeITbeLDUvIY4P0JB/CDpCjGloB5sXyiDhdaPYW+A2AgIDAEcW3n2JU+zfGGuQs"
+     "iv": "KhOR5WW/+KJXNExL",
+     "ct": "1Lmx7nHzoWXHFypPfaFPrDM1Z/0NwHyTa6+RJII7EX8kUhTk+OL9R0zu/oxzuJmobSmZUdl+gLm7zvb40J/HakeNvJcQJNho1J53nq6bj5xrGisHiIeqH3vDaqyXvo2ZZSf3CWxZZHdwnWDvAxu1"
     }
    ]
   },
@@ -52,8 +52,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "lPXyVAY/5Gvc9qmu",
-     "ct": "JZVmU3TlL9p0iw/p4rPefQHyEP87TNabvS2o/jMJCpkdVZsZC4YUlC7NIA1bFrhuIOI7Q4l3u4NhPfiRQTt8bQ/h5rjgJ+AvWhfkZ4CGy6KoRY9JKm8kraDL6+EoJCCp+lIamPHJdJwufTu+R01iBuiu3Bk="
+     "iv": "enp2ZOG7I1zH8KCk",
+     "ct": "oFoM6SHaty4orTPKf3a973TGiOVp115nddwwpmaNSZt6zhs/iJp2WjGqZDd56Cp7hiSDyk9PWCa+Z+kid/RMLekyXK14RVBX1TgqwX3fvtISejPa0Hwn8UeCcDbPK7xM0inK06+hzqOWtN0U6r4dvxw3HVs="
     }
    ]
   },
@@ -66,12 +66,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "S/KfSNc63aUuAV3I",
-     "ct": "BOgKwcPWUhf91ndmGf8dbqRz38h7fovpfr2lif0a95HrJEqFNuwMwiJjyijHDod2Rhuj05rRf2Z1OxvRtpF5zqNDAaWeojoadHBfjou3S5fvP9KtJ/l6svL7q/e1PR6PC1y3V6JefCT7bF1JLBeQRg4="
+     "iv": "WLocHrWtu9tc2CQR",
+     "ct": "x/8g+evDfqiYwjazg+/MNkFuOg6R00vs1rDYoKDYvISA6o1yYGCXCj5Z4rc3wF0U6kabXCWLtgrSXXKnSanwOOZQAbVrmjDHM9uHzsRmp3O63JLN0XdgOpMCExo3rRdaq158S49j8sX5JWxZrd01Ecc="
     },
     {
-     "iv": "oLNFx52wwl3SUVJp",
-     "ct": "qYi/ZXAy4PDRoIaPzljT8DbWBfysI5ZYKXwd472W2ybUjc9o/U8DrVHHmuSRdoYqxIo0OhQJ7Yr95w0aRYG7k3TYx1rdwfX4Scus6mwwmHyZO7+Wf8xzs4BE4xdR+ngrxbEEdmgifiahDp/5FKBdi/w="
+     "iv": "ly232W/QUG3mZOvs",
+     "ct": "HnpIRX0zBkwHV0dNvTYzS/7+HKoTzTO2lgu4ylcUtT85w/M4hfMyD8383n5J+wPM2lmigThSVwGwmQVsxo/UitJaRmdZO1dVlNSJTRJ37M03ydxa0HRGnhSoEKwoj/iNm+tub0myVUhOSDx34U1jP5c="
     }
    ]
   },
@@ -82,8 +82,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "MPOQ8+3cDQjW9+HJ",
-     "ct": "PHrG9a5Qda8VKzM0SyP1C46lg+6qV3E4O9PKnYJJNZLkDEnQz5Wv3f82jF57CHEUeTXZUN6sQHAReS0j6aSqEU0EwJ6rTrym7qMthTV+bTzE/D9jxB1rLzi0iVsGC55f4Wd4TBLUifJqyu8tAxz58CVmNZtxze/f5Uh6YR6/c6h91usMZAcLNeW7oHusDFlwwyjtd8cMARKu4eQ9K7iK0OPfIX4ceSirOxE="
+     "iv": "xznhC0vCgaAeXLVH",
+     "ct": "IuZUdmwY6iN8xhHxduRlN49sbRmr/2HkgqOTn2H25soLshPqLHOTnPGHIobubd2n85e6oGDG4N3SIAL5rsV7X1fINQ/M3oMDRmrjt549WUTDCyX90VgzswNpm7pl6zllZBVOHMUW6NBVapuyPd3twtXQwEclxrAMRgMnBu8+4cUiyzt7Nm8ZqJqYOoRIsdhk98l51v1W0ouxjoW1Zs74m4DglnI33TaTLm8="
     }
    ],
    "tilePick": [
@@ -102,8 +102,8 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "3puktYRmA40oY0Mi",
-     "ct": "ebquea120YfkUmwiNUeswolmZyuMR+b8g/ryzh4PBhZcAvwUW+kf8A7LjI9pZ/y+wZtykXeXDk0tFMkJRN7Bkso3eCOJriPoC2/zcWvjctGcE49I7zNA/0LIHTvvg/Q+FHysDSUzMJei8mZO8rVg6xc5MBMTyfp+flqui86/d1EyXOY="
+     "iv": "YvG7PDsXinGursuo",
+     "ct": "2FQtKl+YW3fv68Soht1cWdpGzt6I8rIPCRqjeF9o8YxJWwI0PxxCx1XpmTIxYGRmKYaJrTI63hn48mPjAY2MWeKpScyvx/24wuJ89e3rHpD7LZuvOjcilx6fQn5r1J8CCR/wyk9H9bIAvbGT99QeBABiy6xGcYCt7fSMtX1VWZ2PHW8="
     }
    ],
    "steps": [
@@ -194,8 +194,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "0gg9Tzu4FzwxRKKx",
-     "ct": "s1JNQ23olJwG6bvlqQRVIOn0q8jeSIlO5wuvjxRh6AMvH+mnqZ/Dn09Wau2EMw7HWE34CNpDi/fc18IXkQyptP/6bd8MayC99GYmmas7fTsUcjMAUecrTrj20SNL24DGu65ZXeztYV1yrdT+2PIHp0Z/yuvUbuc+ffwagrP5SfdyiYeTxMVvVdUIu+EtD5DUkBifvYqaig+MVQKaozn7oH92EJu2ZDyd"
+     "iv": "S1QvHiCEAHXT/lbk",
+     "ct": "gnc/NSGMYhbVDy5ci2OsNbQZo1UG2bI2LhQo5020VxSbRcLXR0MlcjsniJA48go0OpEFYqEWlQqLUgiwNxqPgK085ww83M+Vw1pRUi0fShaQHmrQywlGkWZtv/9YVUoPGILR93d142foOgPx9CbfXN0mTRBkGwuaya1Dhr8VoKQ/aT6qNvPfqR1/la0VKREUwwhudqOGTtueBHewV+ysXicauBpug2Zp"
     }
    ],
    "textFields": [
@@ -206,12 +206,12 @@ window.ESCAPE_DATA = {
   {
    "id": "iseki",
    "title": "遺跡の謎",
-   "prompt": "赤、緑、青、白の4つのメンツに対してそれぞれ牌を選択し、最も得点が高くなる組み合わせを選べ。\n（無選択もできる）",
+   "prompt": "赤、緑、青、白の4つのメンツに対してそれぞれ牌を選択し、最も得点が高くなる組み合わせを選べ。",
    "hints": [],
    "locks": [
     {
-     "iv": "8UlFcelCQX4T56xO",
-     "ct": "jtbsBjkmVrF5Yr8rch2tklJBKHo2dKZOMTA9MDsGme2W+3zFdprQ/aS2a+vEMaHLw/aoKl+mPoF1s2zGqnhYu4+cCiPjQn3yfIBRp6lpQf6AungczHWSGUb4Jnr+frAu/M+MFTlI1pYdm5qwxS83m37m2wbM/W9Pdd3/Cy2zk+b0j5tngOxfaFuYlo6qzZqJUCbkcuffaWzLp8xYyOl0xZGzwindUaBKVLg="
+     "iv": "aO7/7v8G1cAbdEW1",
+     "ct": "v5MdTdqn+aVck7h5I3bGhXD3Yvs/s16LIOJ8Q8Udcn0NH5Q5LCvLDAC0D8Y50cbFUbaLFNGjPMiXSsWHAXbhQI+cU+uG1B+G73qpWTttPY3DDE8VYvSFaGOv1EU99P1gw9PYjCPLmpnuf/qL96cRRgqskaZIoOeJQVC9EymtvJWeQ0Vd7Y+5zzhQlQaIjnY1BbjVrmxZ+mawpyLaD8CoE/lWmkwh5qKNC2hF+cqm860V5R+9jj5nvFpw496d38tJbEaTVbJ2UUvi/+bL+D8QvN9n/pE5JrMBkj6hyPQC/hvloA=="
     }
    ],
    "meldPick": {
@@ -379,8 +379,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "mLvxlZ9aeiyxm7o0",
-     "ct": "X00VpGa4f+asOmSyVHAMj+Uq+opTjCRwTXpPMJGb72MNUt5enT7/Xbe3OjeSX90IRqmiQtOFFjFH0xVCcgMSfJ0ro2DT4OY2NaiG9jKk8r/5p3eVjosdf5gYbq9ioqofH160vSpTiOb5PlHL7uA="
+     "iv": "4npKxOSJYpuOUxg3",
+     "ct": "4dykhJTqJQZoP8KOpEDVv/21AvdSy+NsvwlvQnRU++QiAHliLY6s/FqLd6Im09BEdPLAKF+KSwo910Z5QJM0V2/uxxUaQF+orlBz+YJLWVoB1XL3Qt/zMfEvKelTxdyDUwGMk3wOBY9OBB9NjUk="
     }
    ],
    "steps": [
