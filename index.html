@@ -94,11 +94,11 @@
   .c-red { background: #df8b8f; } .c-green { background: #adca99; } .c-blue { background: #9ab5d5; } .c-white { background: #f4efea; }
   .pick .chip { width: 20px; height: 26px; border: 2px solid var(--line); }
   .pick .who.plain { flex: 1; } .pick .who.plain::before { content: ""; }
-  .pick .state { color: var(--muted); font-size: 15px; }
   .melds { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 10px; }
   .melds button { margin: 0; padding: 6px; background: var(--panel); border: 3px solid transparent; box-shadow: none; color: var(--text); font-size: 14px; }
   .melds button.on { border-color: var(--accent); }
-  .melds .set { display: flex; justify-content: center; gap: 1px; }
+  .melds .none { display: flex; align-items: center; justify-content: center; font-size: 17px; }
+  .melds .set:not([hidden]) { display: flex; justify-content: center; gap: 1px; }
   .melds .set img { flex: 1; min-width: 0; max-width: 36px; }
   .arrow { text-align: center; color: var(--muted); line-height: 1.5; }
   .hint { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.7; }
@@ -108,8 +108,8 @@
 <body>
 <main id="app"><div class="card">読み込み中…</div></main>
 
-<script src="data.js?v=202612260230"></script>
-<script src="judge-core.js?v=202612260230"></script>
+<script src="data.js?v=202612260240"></script>
+<script src="judge-core.js?v=202612260240"></script>
 <script>
 (function () {
   "use strict";
@@ -226,26 +226,28 @@
 
   // 色つきの石碑に面子をはめる問題：meldPick = { slots: [{label, color}], options: [{id, label, tiles}], pair: "chun" }
   //   slots の要素に options を書くと、その色だけ別の選択肢にできる
+  //   tiles が空の選択肢は「無選択」。最初はこれが選ばれている
   const meldOpts = (sl) => sl.options || q.meldPick.options;
   function meldHtml(m) {
     return `<div class="stone">${m.slots.map((sl, i) => [0, 1, 2].map((k) =>
           `<span class="c-${esc(sl.color)}" data-slot="${i}"${k ? "" : " data-first"}></span>`).join("")).join("")}
         ${m.pair ? `<span data-first>${tileImg(m.pair)}</span><span>${tileImg(m.pair)}</span>` : ""}</div>` +
       m.slots.map((sl, i) => `<div class="pick" data-i="${i}">
-        <div class="row"><div class="chip c-${esc(sl.color)}"></div><div class="who plain">${esc(sl.label)}</div><div class="state">未選択</div></div>
-        <div class="melds">${meldOpts(sl).map((o) => `<button type="button" data-id="${esc(o.id)}" aria-label="${esc(o.label || o.id)}">
-          <div class="set">${o.tiles.map(tileImg).join("")}</div>${o.label ? esc(o.label) : ""}</button>`).join("")}</div></div>`).join("");
+        <div class="row"><div class="chip c-${esc(sl.color)}"></div><div class="who plain">${esc(sl.label)}</div></div>
+        <div class="melds">${meldOpts(sl).map((o) => `<button type="button" data-id="${esc(o.id)}" aria-label="${esc(o.label || o.id)}" class="${o.tiles.length ? "" : "none on"}">
+          <div class="set"${o.tiles.length ? "" : " hidden"}>${o.tiles.map(tileImg).join("")}</div>${o.label ? esc(o.label) : ""}</button>`).join("")}</div></div>`).join("");
   }
   function wireMeld() {
     document.querySelectorAll(".pick").forEach((el) => {
       const i = +el.dataset.i, btns = el.querySelectorAll(".melds button");
+      const none = meldOpts(q.meldPick.slots[i]).find((o) => !o.tiles.length);
+      picked[i] = none && none.id;
       btns.forEach((b) => b.addEventListener("click", () => {
         picked[i] = b.dataset.id;
         btns.forEach((x) => x.classList.toggle("on", x === b));
-        el.querySelector(".state").textContent = "選択中";
         // 上の石碑にも、選んだ牌を並べる
         const tiles = meldOpts(q.meldPick.slots[i]).find((o) => o.id === picked[i]).tiles;
-        document.querySelectorAll(`.stone [data-slot="${i}"]`).forEach((c, k) => { c.innerHTML = tileImg(tiles[k]); });
+        document.querySelectorAll(`.stone [data-slot="${i}"]`).forEach((c, k) => { c.innerHTML = tiles[k] ? tileImg(tiles[k]) : ""; });
       }));
     });
   }
