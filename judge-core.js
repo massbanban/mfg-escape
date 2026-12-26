@@ -64,6 +64,8 @@
     if (Array.isArray(q.tilePick)) out.tilePick = q.tilePick;
     // 複数の答えを文字で入力する問題：textFields（欄の名前の一覧）
     if (Array.isArray(q.textFields)) out.textFields = q.textFields;
+    // 色つきの石碑に面子をはめる問題：meldPick（欄と選択肢）
+    if (q.meldPick) out.meldPick = q.meldPick;
     return out;
   }
 

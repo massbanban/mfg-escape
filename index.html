@@ -86,6 +86,20 @@
   .grid button { margin: 0; padding: 3px; background: transparent; border: 3px solid transparent; box-shadow: none; }
   .grid button img { width: 100%; display: block; }
   .grid button.on { border-color: var(--accent); }
+  /* 色つきの石碑に面子をはめる問題 */
+  .stone { display: flex; justify-content: center; gap: 1px; background: var(--panel2); border: 3px solid var(--line); padding: 12px 6px; margin-bottom: 14px; }
+  .stone span { flex: 1; min-width: 0; aspect-ratio: 3 / 4; }
+  .stone span + span[data-first] { margin-left: 4px; }
+  .stone img, .melds img { width: 100%; display: block; }
+  .c-red { background: #df8b8f; } .c-green { background: #adca99; } .c-blue { background: #9ab5d5; } .c-white { background: #f4efea; }
+  .pick .chip { width: 20px; height: 26px; border: 2px solid var(--line); }
+  .pick .who.plain { flex: 1; } .pick .who.plain::before { content: ""; }
+  .pick .state { color: var(--muted); font-size: 15px; }
+  .melds { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 10px; }
+  .melds button { margin: 0; padding: 6px; background: var(--panel); border: 3px solid transparent; box-shadow: none; color: var(--text); font-size: 14px; }
+  .melds button.on { border-color: var(--accent); }
+  .melds .set { display: flex; justify-content: center; gap: 1px; }
+  .melds .set img { flex: 1; min-width: 0; max-width: 36px; }
   .arrow { text-align: center; color: var(--muted); line-height: 1.5; }
   .hint { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.7; }
   .foot { text-align: center; color: var(--muted); font-size: 14px; margin-top: 20px; }
@@ -94,14 +108,14 @@
 <body>
 <main id="app"><div class="card">読み込み中…</div></main>
 
-<script src="data.js?v=202612260210"></script>
-<script src="judge-core.js?v=202612260210"></script>
+<script src="data.js?v=202612260230"></script>
+<script src="judge-core.js?v=202612260230"></script>
 <script>
 (function () {
   "use strict";
   const app = document.getElementById("app");
   const D = window.ESCAPE_DATA;
-  const STORE = "escape-cleared:" + D.salt.slice(0, 8);
+  const STORE = "escape-cleared2:" + D.salt.slice(0, 8);
   let cleared = {};
   try { cleared = JSON.parse(localStorage.getItem(STORE) || "{}"); } catch (e) {}
   const save = () => { try { localStorage.setItem(STORE, JSON.stringify(cleared)); } catch (e) {} };
@@ -210,6 +224,32 @@
     });
   }
 
+  // 色つきの石碑に面子をはめる問題：meldPick = { slots: [{label, color}], options: [{id, label, tiles}], pair: "chun" }
+  //   slots の要素に options を書くと、その色だけ別の選択肢にできる
+  const meldOpts = (sl) => sl.options || q.meldPick.options;
+  function meldHtml(m) {
+    return `<div class="stone">${m.slots.map((sl, i) => [0, 1, 2].map((k) =>
+          `<span class="c-${esc(sl.color)}" data-slot="${i}"${k ? "" : " data-first"}></span>`).join("")).join("")}
+        ${m.pair ? `<span data-first>${tileImg(m.pair)}</span><span>${tileImg(m.pair)}</span>` : ""}</div>` +
+      m.slots.map((sl, i) => `<div class="pick" data-i="${i}">
+        <div class="row"><div class="chip c-${esc(sl.color)}"></div><div class="who plain">${esc(sl.label)}</div><div class="state">未選択</div></div>
+        <div class="melds">${meldOpts(sl).map((o) => `<button type="button" data-id="${esc(o.id)}" aria-label="${esc(o.label || o.id)}">
+          <div class="set">${o.tiles.map(tileImg).join("")}</div>${o.label ? esc(o.label) : ""}</button>`).join("")}</div></div>`).join("");
+  }
+  function wireMeld() {
+    document.querySelectorAll(".pick").forEach((el) => {
+      const i = +el.dataset.i, btns = el.querySelectorAll(".melds button");
+      btns.forEach((b) => b.addEventListener("click", () => {
+        picked[i] = b.dataset.id;
+        btns.forEach((x) => x.classList.toggle("on", x === b));
+        el.querySelector(".state").textContent = "選択中";
+        // 上の石碑にも、選んだ牌を並べる
+        const tiles = meldOpts(q.meldPick.slots[i]).find((o) => o.id === picked[i]).tiles;
+        document.querySelectorAll(`.stone [data-slot="${i}"]`).forEach((c, k) => { c.innerHTML = tileImg(tiles[k]); });
+      }));
+    });
+  }
+
   // 一度正解した謎は、もう一度開いても正解画面を出す（同じ端末のみ）
   if (cleared[q.id] && !retry) { showClear(cleared[q.id]); return; }
 
@@ -217,10 +257,11 @@
       <div class="label">${esc(q.title)}</div>
       ${q.steps
         ? (q.prompt ? `<div class="status">${esc(q.prompt)}</div>` : "")
-        : `<h1>${q.tilePick ? "牌を選べ" : "答えは？"}</h1>${q.prompt ? `<p class="prompt">${esc(q.prompt)}</p>` : ""}`}
+        : `<h1>${q.tilePick || q.meldPick ? "牌を選べ" : "答えは？"}</h1>${q.prompt ? `<p class="prompt">${esc(q.prompt)}</p>` : ""}`}
       <form id="f" autocomplete="off">
         ${q.steps ? stepsHtml(q.steps)
           : q.tilePick ? pickHtml(q.tilePick)
+          : q.meldPick ? meldHtml(q.meldPick)
           : q.textFields ? q.textFields.map((l) => `<div class="pick"><div class="row"><div class="who">${esc(l)}</div></div>
               <input class="tf" placeholder="答えを入力" autocapitalize="off" spellcheck="false" style="margin-top:8px"></div>`).join("")
           : `<input id="a" placeholder="ここに答えを入力" autocapitalize="off" spellcheck="false">`}
@@ -234,6 +275,7 @@
         btn = document.getElementById("b"), out = document.getElementById("r");
   if (q.steps) wireTargets(q.steps);
   if (q.tilePick) wirePick();
+  if (q.meldPick) wireMeld();
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -251,6 +293,12 @@
         return;
       }
       answer = picked.join("|"); // 例：pin5|man5|sou5
+    } else if (q.meldPick) {
+      if (q.meldPick.slots.some((_, i) => !picked[i])) {
+        void out.offsetWidth; out.className = "result ng"; out.textContent = "すべての色の牌を選んでください。";
+        return;
+      }
+      answer = picked.join("|"); // 例：a|b|c|d（選択肢のidを 赤・緑・青・白 の順に）
     } else if (q.textFields) {
       const tfs = [...document.querySelectorAll(".tf")].map((x) => x.value.trim());
       if (tfs.some((v) => !v)) {

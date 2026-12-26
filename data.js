@@ -13,16 +13,16 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "AhtlmmMvAAAaW6yW",
-     "ct": "sMs98V8/+5D6++Y/Lmus/x8siT1JgYsCzEarF4j/DkBLCYgGtpjOhtNmwf+qooUZImDst1UXkpefV5EPf6uu2V6RLRC8hWToPg80mQOmO3PlcYlnVM4RSxC0u2k8Z9LWP+nNNjGr"
+     "iv": "5mwXcWa6iIiNOihi",
+     "ct": "5oJDv9Jdv6l3xUt6ydXJI6FSNtmD91wO7wgw6oGICTzbkPr0ngfGvAgAoxU+G9sm3aaa44Y3LVfe/5+zeGDHivx0V4W1tr4iD0+HP9Uzug1YGQKst8t1tQuN2Pv8WCfSEZ58LTuP"
     },
     {
-     "iv": "ihB+/uyvBGGxBZ2n",
-     "ct": "hR1x3kbgxIx32UPl8+zyx70LJMHLIHBROtTfaMEeFbqnBimi2cgmwJaEt3EsjrgBwOTXetDqv1jRVVViMhyRvPxCvq8oiBpjylvj3HOMyuJty332kmWxqBZTyorCy4MZNf+kwTMY"
+     "iv": "GvAr8MXK09h5t3KA",
+     "ct": "PZjcEW1A4bpHx3d5s27TOLqAb9KQvAk5foUcg66+ujInxEI1dLD6walmi3SgivC3+YMWpQpiA6qWyx8kfvsBqsMfXzGOKZ8lK6TBpu6kkL2KhDOLeMIZASEl6p5P5w0WKPB+Z97d"
     },
     {
-     "iv": "R3JGPrUkMADOzrEj",
-     "ct": "UInynapycVnKfAPs9HjHhcIUam2ENyDjEOGSUyxoJcimODBiCLbM6XI1hRhN5VXLGO994UE9Lv0etJxrhlGT+KVSm7V+k3QfGG6WwktzqxlM+IGy38l6JdmPc/XJIEqS1KUtwml8"
+     "iv": "pPhkuswS9holzKxD",
+     "ct": "F21U05oUynns3qhg5svPH6lwFOB2BOWBAKt8bUOf33yiRtKDRfvCihxdYvFYbd7t7tnTqr11amzuEBhohssWjYSN/AuGLjv3OkqeWXK6ZSpuJvfTdSAfJvppp5fi9hdxfQL0PBld"
     }
    ]
   },
@@ -36,12 +36,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "vQ9PaTYX/VVX1UDB",
-     "ct": "sx0InmoioXt8qQtk8DzsPDAm5tlQhLu4HmcHKH97UoqRY0Y2ciyrOy6l929B98YZnVwhSiYxrOR9Bl4UF8BrSNeN9MKeuhd8TOKXQSlu4WwGGiv/qIu7MyTfAqMnopkITG/d/Ss0Y5ROzx/mcBQG"
+     "iv": "FpKTUBRejnRmnWmh",
+     "ct": "smHrjRgfYPIArVJk7oNTA/3ZkTBZWBnzKvzyT0EGNWQ7WzKbpDtK8h/XJRcKBAMwD9YAhGFe8UdrRw2rMwsJ5MHKWz4uyBu80/UXsy7yf+6J04xwuUjnGJfSyg6i3iVFPqwBaiFHQgOOIj5u+wFr"
     },
     {
-     "iv": "NMCsjHTu8v7+gG06",
-     "ct": "laZqHvm3fWuQus6XZSL0qx/aSnNhEnPbSX23e5ET8PZ4PxE9UhsnINa5p42hfNHscapZfewG6AdntScxJ/H9dRKUKN7y+bDkYrv3lTUSqtzmNJEi6FFguKHfTaXZm8mnR1nTmGNSc8oB4VsOow8a"
+     "iv": "0qpQdL+e6gzM7O8X",
+     "ct": "hHJNeLnk07O8t/m+1CH5QEaTz7CP4VvozgSYQBHcr9hlSm2nSfACwwgKSzStHdj1NRG87ZimX5hgObTGwaVO+IeQJWuuZSbAUFmyoMt6B3xDBeOzqgKLJ0Y5YDjJnV+3kq4kMt9cIWPOc0Hs1/Po"
     }
    ]
   },
@@ -52,8 +52,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "nudPSn+No1SOWQlf",
-     "ct": "dLM6i8llMJlO36ZjlDLUMq9hz2jKScGxr4a8xEIcOD5Rx07O7oSCsKXwUsR4WEaYM7bBo0PnGUiGK4XLnNMJBl3z5cmJFV3jMCKFzaXNvhuSDgnAvXxGBId1XWsRBYbcXGQgCUH+2n0OAlwtAsuHw52bNWg="
+     "iv": "B5jf6OkkB73U4JVf",
+     "ct": "C9Eos58iW+6wcTJRhDDqPrjCzYd7ljqVOY9R90HPbtjZBhlIgUqXeyvWdri28bEKN/Cev34af+FTDaT+FJ3/g26ucSojLzHiPGpjmcsSTyvJ5f+FRhAvjG9mkr4gdAvZPiK64d6RsfHIw7bhSm2foKtazpU="
     }
    ]
   },
@@ -66,12 +66,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "gEwmoNZ+/1O8sNSH",
-     "ct": "YTVzr0zzcWc5prlujIAQg35N+Q5dR9PZbIu+wbfob3t5/qNyPRJ3AxhMfuqR2eCv0Tvv4bQtGRbW5TZScK4iKi8/sAzbZ/uHvuyg4FZD5LDZn7nQILZylWILBPPnMp3Z2Ea76skI74+sDLSpZuWIi0w="
+     "iv": "e+oBFcigdkQuMesu",
+     "ct": "T312IXezPuv1y67iSDyCZP499zFg8nSuZ2WceaMH5u8KzM+B3m903XvI/PjrrhGCTd1gviTEptvI1EG2Xkfp2yN/qQZtFj+BWlZU7d1B4rtYr4QI+Zt5B1M3N2lhKi1UHa2ctQmJdLxN88Y+sHaGK+4="
     },
     {
-     "iv": "Do7pumUW7vWI4+fc",
-     "ct": "ZKI61IQt6mxO8GPNDAgwt9MEMWTfkPAJ5ZU7DW9gjdfCYi826OpLIxbWLH8FNqLxTPi68GZ961aGNAkBRCVNmN7UkhG0rWfgJp78d8JRL9ZdZ5vgbO6EOSMl1n1OmLjxB72hLnJ9zYZbuTvL1phYwlk="
+     "iv": "J6C4PaichLgj0sJU",
+     "ct": "195dXO0XU+LQe6NwBsKAin8DzhlO83InsmeNjZoZCBBZ/+6tTXoU4nUahTtL+e+iK4W3haIA6LXtKLuuNVfP5x9dSW0bInq+u5GnoQYfNOn0YYo+3NGJ3VVPskZDHllSXDpz/E1Ai98QMIXfF4iWs0w="
     }
    ]
   },
@@ -82,8 +82,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "wTZVNFlEZxGZzrXs",
-     "ct": "HtkSkNiLrLcQ8gPEzGG4O/J4t7Lc+Ur/ysbsDJPaXnkF0bjdqs92XWQad7YHcthKQPM3M2UoIfyzd5bYc55Io4d6L14YMRp1B30U/WgJJY0/Y6ZKBTZ3qEHJgHv/ql4htX8t4knv2ljbRFju56u5AAr12xNFlgZcbxmloDJ5dQQeS86ys05PegXngspScJm+2T6Khhq8dlCTeFwV/j6Thk4Tbb5K/ObgKpY="
+     "iv": "5wEIsqhEIBOayoHg",
+     "ct": "cbjYj6P/qTWmEcPDXAhDdxIzzf7YC4/CPc7PXnHo+zd3wC+Dwid1gW9uLtmyL6G4OTk72UIIcO/2GuXtWhoIXypR3u4uVcraChpHZSHgK18ua619EZbkSkKo7lnQfVtoM6TacYGKfay5jIz0MV6Zf2PMu8GZOge60dsVHokFX50BEo7AKiJgJGCFrOUEc4ovnr71Dcb7e187EuNbJXcX8VCVxkioK5LBjqM="
     }
    ],
    "tilePick": [
@@ -102,8 +102,8 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "brDGxfLoMKt2NH/k",
-     "ct": "+lpsixRbj1KLfYnI5iptprZAX3F0eYiL3XeiIvyO6uee7THXcqcM9HiIMnSBvCg0dD+1muWTvu97m3/aH3BWeQ9soS/3skq/lvhHRGYTBCqPBLICePlyGKcaTEwnYWyWV/PHjE+Ib0NXAOH2GAc379m9olrdGk89PUdOR7EOio3asdk="
+     "iv": "eQVDCvwidHxpxcZP",
+     "ct": "AtH1uu0rPALQ10cbIv79AW8RYo5VZg6xwx48AY2dbOjvQ7uBkHIPRcZKq3faDbfiFGWXJ4i1CUXhpiaCVLnPB3gA/lFdsb7sFDcK2KdXEsA4PIAARDbD+W3psxTfvFzlyP6VMjukb1jlBWEFxeP5rZMxwc7QK7JpvPoE7g824dJecQ8="
     }
    ],
    "steps": [
@@ -194,8 +194,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "TZAfD/FEsaIZ6pJX",
-     "ct": "u1ffADWGk/63ExJ5nHm7VVKMAwnHSL0nJHYv9Na+eYtM+gZlQhN7DipZaSrM0H+Jbk9ru7QZfYbIbthBXhucbSoFmgC3SsGIEAU+pXvCoHLQuCnEj9seicyVWHFjCI7YT72aOiGGmRhhEZnfDBnSfZ+rs/uyp+L/H4JvTdSi3EyIAt6xaSYB6oGfoIff1kOkftHN6MdDT7uVDqVxfsGbN7yOxmjHhTwQu30="
+     "iv": "PQ1rOQYbUj256AIJ",
+     "ct": "xXbWd4OSRxSLg0O6IIfekesgjVl6hk5iWy4g/WUl9t3QjXIlBSld3SVTPyNj5Xufe2N49uvQmFcQbLPARKXXRFBBL5PlfczCEU++YMZPXhYuk8PLPlgN8nHJf9x8DCDRESPxwHULmIloJMdh1aBH5woj1vDznp/wHIGnTf2Fhg1SP7frZ/ea22V9UrgnTlAaoNxVoeYLVo848gtRDUE8RKmQSp8EKU6H"
     }
    ],
    "textFields": [
@@ -204,14 +204,85 @@ window.ESCAPE_DATA = {
    ]
   },
   {
+   "id": "iseki",
+   "title": "遺跡の謎",
+   "prompt": "赤、緑、青、白の4つのメンツに入る牌を選び、最も得点が高くなる組み合わせを完成させよ。\n（選択肢は仮です）",
+   "hints": [],
+   "locks": [
+    {
+     "iv": "vZ0YOVHysWZbSrdv",
+     "ct": "I0i5vinaq/ouk6O1DAVNqnxQst2jSQfXhQXJeuX0s5pJJMhV//qwrzfK3L62soCp7opfASVvBkqGZUbiijBFZn1NGLTN+m0h2FzBA6BuKVuAzr3h/hpcjDcorJ33zbEUqfbHBlzxNciVMsfdYEK/CN/aIAILBVXYHUboC+blSwvMAO7GnWpKj2N+YlOmNO3CbsgMQUnPJ3cJ4hM4qaLF6Y97stRvFRhjeTM="
+    }
+   ],
+   "meldPick": {
+    "slots": [
+     {
+      "label": "赤",
+      "color": "red"
+     },
+     {
+      "label": "緑",
+      "color": "green"
+     },
+     {
+      "label": "青",
+      "color": "blue"
+     },
+     {
+      "label": "白",
+      "color": "white"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "label": "仮1",
+      "tiles": [
+       "man1",
+       "man1",
+       "man1"
+      ]
+     },
+     {
+      "id": "b",
+      "label": "仮2",
+      "tiles": [
+       "pin5",
+       "pin5",
+       "pin5"
+      ]
+     },
+     {
+      "id": "c",
+      "label": "仮3",
+      "tiles": [
+       "sou9",
+       "sou9",
+       "sou9"
+      ]
+     },
+     {
+      "id": "d",
+      "label": "仮4",
+      "tiles": [
+       "ton",
+       "ton",
+       "ton"
+      ]
+     }
+    ],
+    "pair": "chun"
+   }
+  },
+  {
    "id": "battle2",
    "title": "2戦目",
    "prompt": "トイトイ\nHP：7500\nMP：20",
    "hints": [],
    "locks": [
     {
-     "iv": "PX8rV7g65TF5OgZG",
-     "ct": "yDH20V6lO8pph3tefWqrXMZbkyzM8eC825FN+5CsfMLYsURrwL8APO3+2ZnWj4ORn8XwI7aobfmypiKvuvIYhFMeHzO5gdjoMlcQblOdsmeZFS4iLTV1HHiD2mVYyom2uJl55gtxysTcOF6TFKI="
+     "iv": "DokxemzXgKdEgC2/",
+     "ct": "V4e4oxOmDGnRJxXuYvztB1IsddB2O+ZlYbcGKRIXPq8d3aBHABxRGru9Z+6zBOnD3xgdOkzMeVyujtUbAuiMNgap00MmI/AoD3lISrRS6Koee5h7/tiZj5IwaDWohJPcuZkib4yv7+AVTqLuZHM="
     }
    ],
    "steps": [
