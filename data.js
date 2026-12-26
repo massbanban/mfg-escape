@@ -190,12 +190,12 @@ window.ESCAPE_DATA = {
   {
    "id": "battle2",
    "title": "2戦目",
-   "prompt": "トイトイ\nHP：？？？？\nMP：？",
+   "prompt": "トイトイ\nHP：7500\nMP：10",
    "hints": [],
    "locks": [
     {
-     "iv": "KX/D+NwMROFFAXeq",
-     "ct": "9Jrl6bBF/AccS6H5FucW/QhuMTYTZPw4HaJg4mjYM7bB69ZiP/IXLNSGv1h9rlGU5R4RzncqdHP0JkNIjBhFaCdutVwv3lFpF3pJZuyGf+BAU/mySopgyT/isFl5xmDdmUZOVyC5FP0ygvnq7Nk="
+     "iv": "FYX13p0BAgonYXHh",
+     "ct": "xLJn31pHMbcg0BAIxFK60h2qg7iwvKL7MlV0XrTrqjaImsrQKznAwT6mOoF8j7Spjtf4E2Q5Lo4G/J6YbyaAWiTkhYP7jY9oHnRi08SiOGlU75xX2ac7Mt73KV0ZsWbznr71SATAtYI7mtQ7GgE="
     }
    ],
    "steps": [
@@ -208,16 +208,23 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "ピンフ",
-       "desc": "MP消費3、単体に4000ダメージ",
+       "desc": "MP消費2、単体に2000ダメージ",
        "targets": [
-        "敵A",
-        "敵B",
-        "敵C"
+        "漆黒の翼",
+        "残酷な小鬼"
        ]
       },
       {
        "label": "トイトイホー",
-       "desc": "MP消費3、全体1500ダメージ"
+       "desc": "MP消費4、全体1000ダメージ"
+      },
+      {
+       "label": "スーアンコ",
+       "desc": "MP消費8、単体に6000ダメージ 与えたダメージ分、自分のHP回復",
+       "targets": [
+        "漆黒の翼",
+        "残酷な小鬼"
+       ]
       }
      ]
     },
@@ -230,26 +237,29 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "ピンフ",
-       "desc": "MP消費3、単体に4000ダメージ",
+       "desc": "MP消費2、単体に2000ダメージ",
        "targets": [
-        "敵A",
-        "敵B",
-        "敵C"
+        "漆黒の翼",
+        "残酷な小鬼"
        ]
       },
       {
        "label": "トイトイホー",
-       "desc": "MP消費3、全体1500ダメージ"
+       "desc": "MP消費4、全体1000ダメージ"
+      },
+      {
+       "label": "スーアンコ",
+       "desc": "MP消費8、単体に6000ダメージ 与えたダメージ分、自分のHP回復",
+       "targets": [
+        "漆黒の翼",
+        "残酷な小鬼"
+       ]
       }
      ]
     },
     {
-     "label": "敵Aの攻撃",
-     "damage": "？？？？"
-    },
-    {
-     "label": "敵Cの攻撃",
-     "damage": "？？？？"
+     "label": "漆黒の翼の攻撃",
+     "damage": 5000
     },
     {
      "label": "自分の行動③",
@@ -260,22 +270,66 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "ピンフ",
-       "desc": "MP消費3、単体に4000ダメージ",
+       "desc": "MP消費2、単体に2000ダメージ",
        "targets": [
-        "敵A",
-        "敵B",
-        "敵C"
+        "漆黒の翼",
+        "残酷な小鬼"
        ]
       },
       {
        "label": "トイトイホー",
-       "desc": "MP消費3、全体1500ダメージ"
+       "desc": "MP消費4、全体1000ダメージ"
+      },
+      {
+       "label": "スーアンコ",
+       "desc": "MP消費8、単体に6000ダメージ 与えたダメージ分、自分のHP回復",
+       "targets": [
+        "漆黒の翼",
+        "残酷な小鬼"
+       ]
       }
      ]
     },
     {
-     "label": "敵Bの攻撃",
-     "damage": "？？？？"
+     "label": "残酷な小鬼の攻撃",
+     "damage": 3000
+    },
+    {
+     "label": "自分の行動④",
+     "options": [
+      {
+       "label": "リーチ",
+       "desc": "自分のHP-1000 次回攻撃力2倍"
+      },
+      {
+       "label": "ピンフ",
+       "desc": "MP消費2、単体に2000ダメージ",
+       "targets": [
+        "漆黒の翼",
+        "残酷な小鬼"
+       ]
+      },
+      {
+       "label": "トイトイホー",
+       "desc": "MP消費4、全体1000ダメージ"
+      },
+      {
+       "label": "スーアンコ",
+       "desc": "MP消費8、単体に6000ダメージ 与えたダメージ分、自分のHP回復",
+       "targets": [
+        "漆黒の翼",
+        "残酷な小鬼"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "漆黒の翼の攻撃",
+     "damage": 5000
+    },
+    {
+     "label": "残酷な小鬼の攻撃",
+     "damage": 3000
     }
    ]
   }
