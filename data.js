@@ -186,6 +186,98 @@ window.ESCAPE_DATA = {
      "damage": 3000
     }
    ]
+  },
+  {
+   "id": "battle2",
+   "title": "2戦目",
+   "prompt": "トイトイ\nHP：？？？？\nMP：？",
+   "hints": [],
+   "locks": [
+    {
+     "iv": "KX/D+NwMROFFAXeq",
+     "ct": "9Jrl6bBF/AccS6H5FucW/QhuMTYTZPw4HaJg4mjYM7bB69ZiP/IXLNSGv1h9rlGU5R4RzncqdHP0JkNIjBhFaCdutVwv3lFpF3pJZuyGf+BAU/mySopgyT/isFl5xmDdmUZOVyC5FP0ygvnq7Nk="
+    }
+   ],
+   "steps": [
+    {
+     "label": "自分の行動①",
+     "options": [
+      {
+       "label": "リーチ",
+       "desc": "自分のHP-1000 次回攻撃力2倍"
+      },
+      {
+       "label": "ピンフ",
+       "desc": "MP消費3、単体に4000ダメージ",
+       "targets": [
+        "敵A",
+        "敵B",
+        "敵C"
+       ]
+      },
+      {
+       "label": "トイトイホー",
+       "desc": "MP消費3、全体1500ダメージ"
+      }
+     ]
+    },
+    {
+     "label": "自分の行動②",
+     "options": [
+      {
+       "label": "リーチ",
+       "desc": "自分のHP-1000 次回攻撃力2倍"
+      },
+      {
+       "label": "ピンフ",
+       "desc": "MP消費3、単体に4000ダメージ",
+       "targets": [
+        "敵A",
+        "敵B",
+        "敵C"
+       ]
+      },
+      {
+       "label": "トイトイホー",
+       "desc": "MP消費3、全体1500ダメージ"
+      }
+     ]
+    },
+    {
+     "label": "敵Aの攻撃",
+     "damage": "？？？？"
+    },
+    {
+     "label": "敵Cの攻撃",
+     "damage": "？？？？"
+    },
+    {
+     "label": "自分の行動③",
+     "options": [
+      {
+       "label": "リーチ",
+       "desc": "自分のHP-1000 次回攻撃力2倍"
+      },
+      {
+       "label": "ピンフ",
+       "desc": "MP消費3、単体に4000ダメージ",
+       "targets": [
+        "敵A",
+        "敵B",
+        "敵C"
+       ]
+      },
+      {
+       "label": "トイトイホー",
+       "desc": "MP消費3、全体1500ダメージ"
+      }
+     ]
+    },
+    {
+     "label": "敵Bの攻撃",
+     "damage": "？？？？"
+    }
+   ]
   }
  ]
 };
