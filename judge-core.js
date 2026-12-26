@@ -60,6 +60,8 @@
     const out = { id: String(q.id), title: q.title || "", prompt: q.prompt || "", hints: q.hints || [], locks };
     // プルダウン式の問題：steps（行動の欄）は答えではないので平文のまま渡す
     if (Array.isArray(q.steps)) out.steps = q.steps;
+    // 牌をタッチで選ぶ問題：tilePick（欄の名前の一覧）も答えではないので平文で渡す
+    if (Array.isArray(q.tilePick)) out.tilePick = q.tilePick;
     return out;
   }
 

@@ -13,16 +13,16 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "PFSeKg8Cc8tBWh6X",
-     "ct": "I0gTA13I3vzAfU7whBio1B8mpobmKaDsdwJwoDXnDTISTlNS/FgSip+/a46n1m/Oerug6tX+8kSxWh4K3t4M80FOeSK0yWgdDr7gpga+NJjB2emmlJ2OMYf8WTzA0p2ayuiDwPQ9"
+     "iv": "S/K9pQcuStW9QdfK",
+     "ct": "H3MDRmfV/txkBMg4zNXiLo3S5tbKtn0CcOC1LwGJvITg3kkKs6T3h0t7u+sfZHDNJFoWW0uLbfVgXYg+4He6d6QHwrPcxTq5Sl1PsOO7IFzT2QrIrVh/ckMKGkN+wCQ/6jln2+aw"
     },
     {
-     "iv": "ZRwk909eOTrI6HrQ",
-     "ct": "x4tagUWYmlAdl1W+RDZy+PS1GzdrNfNVGr27WVWvFntaLrWNKNusEAUPTzKi+dNWIfOCry1zV0ONI7rAAtFuRKXoZ3X8uIblIq+F8IYhYgFi+MJImlvHQyI+T1rwOLK4SdNm46u+"
+     "iv": "7STpcyJU0Q+/SEcE",
+     "ct": "VwY6K7Vp3o8ioihy/wl727EVUz0WIZYV7n2uNbGvbBrfX63SATuIbO8HUHGfXkEGIwQtksBmX6q5LFEid6jE4YE8z0vY/+CzOw9KiEhbFgXxe3rYo1wCFFImuvT0+vTqU/JmZrgt"
     },
     {
-     "iv": "4zqQbefWIBUn4Wm0",
-     "ct": "IDwdohtjiw8Vs8+iuyXgoP6OfJNGBittlAsyz83xFiZ6BtQguzygH89O9xMiihX9JC4wDOkETIUOkTVeajMafMO/zjRHyfZdORPjp0/+LL7gZnJZrGDRxa94wVWocsvrcwIQkNV3"
+     "iv": "PXlvx5ia4P2dY1Gy",
+     "ct": "4+dS4L5rarePQDPgJZybkeA0BWniW9lZHir2MPTAKeVOiSZwW/5GG0o9tOb1PN8B0s53spG0gWpIGT1UGL7NR2L/QNyZhyDcLicjF69Ymmnc+bA4zYy3pgItb2xpAwbcuRt7rEs/"
     }
    ]
   },
@@ -36,12 +36,12 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "0pp7b/N30308ybKP",
-     "ct": "XLzrnDbFtM9ZywnhG8TnKP8vz4qCJU/RUieDtEweEKWJY4tcRXnDjeGuraRt6/D9D/ipGv7LPEPlNL4/020wA4MczXPaPY7+vHKCSe16tFacRV+qFJl6Odjs8hQYQzw5KmWJkBVASn3SW7LedDva"
+     "iv": "SW+OFZEAFlRKrMaD",
+     "ct": "zkBP4IZui90VjVnNw0vwwUMQUPsXfQD43YEqS1p0VZBwarmjBzJXNqQBEZiM+LruHVv/3w0gTrdgaDb641K6H8OvQacJtzqDJfkN1dgNrE3MEO3w5ouXOsB5LI1acZ5GNmrdIO80Yjknz0tBKZvB"
     },
     {
-     "iv": "ADCXeiwUUKCwWwwH",
-     "ct": "uTNgq6fg/aF+x9HfwmyqRN6ThO/VD2+V1HV1RCOWBSSnMxCdcqr5Yr3zOCmXUuKj4CkDow0B9UTmudvsQmdVS999cFWHz6swOLVCORlqwJWZgir7O8SkTW6uI2dN/sFXjJjhoxSI4EOVBssrpi+o"
+     "iv": "yk+PBhado+DtjpfE",
+     "ct": "mzOvoveNaFUUMEBHZFQacx6zrssabKRj7cucOzUixC+UvI7fJxgaZljfV+9Y6BeQOZpT+mjDNaLnCvvUlqvGPZZ4WLc8HY5siPhGVcJnGAHvQuv4eYJPOMYLRr1rtg01YGwg15J98T/RhZQOc1Jk"
     }
    ]
   },
@@ -52,8 +52,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "IoHj5HcbT14GdSxj",
-     "ct": "JeqsjINwPf0UG3yMgEk8CV28KRaTAr4P9d8xQ7US1KjiJvjk+2KFWbHT+w52g0RivhyBju8fdL43MIvvD+TKbq729IWEaZ3bNWlQeD8O9xcKCj64hwYU8gNkereivfGRhhe42PviQBr7nDenFj2pKgIvyOQ="
+     "iv": "yJPTsi8UnmcVMeGM",
+     "ct": "QP5QzFVbVRRCW3z2ifNiLTTevFxvYzve9/2+3JKNFqbBqPQH/yg2eEeBKen16CTlzN0Mou332onE6xJdXlS6MhDSGlQiJQSmo/uRuCYc0NZJbdsw3dCPQYYKiN6LSa2QSuxj777Vw3dxVWnf69bJHymhxQk="
     }
    ]
   },
@@ -66,13 +66,30 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "QPUMugL5HA4ncTsn",
-     "ct": "f/OlXKE3iU/I/OMz3ELKU5y+WQJss9i5po/u4X7PSn+x2rlSlXg+GnyKXd5PBn0oxNjoQWOtWNVJrKNRiRZxMxJNtAn8vVXDuc5qip671o78JDSBfsZ5WL1G/dBUVzioN3KKJ/eMgV2hMK2Hgwlj6jQ="
+     "iv": "+p3O/e7CCtrNkeZP",
+     "ct": "JE0mqWncrq1JBGIeiJxFPpDqm3acdsI8OyingHYKbh8T6eUy1WwjD71gF2E3VCOofXZDqo+Xy/88AeoJmUlx2o6Q5fYmRakq4AUluNtZyeCDprDMMyxqx/DnwPalfRuekBiq7lGXMzwPNgEWsdSPgcU="
     },
     {
-     "iv": "woA9R2Nsz4NCW+Yg",
-     "ct": "Dc7GJrI74dWVDRJK1b1MdH0sR8KFP0Lb4GFo+fbJO9JpuKmtk8RgIPkvG3eTrgT8Pv0aNx2glfcsN2eT5paeGUd/IbZ4ZVYjUAcmkJZqzaZvDoObCFDUM1h0NdCcCV/u9AtZ6YXUFU4FG4LXWULbfY8="
+     "iv": "mwS9DcP4ggHsYKCB",
+     "ct": "Hr+2cwooZ2HRuHgAIaP/+Ve77afVje7hyK8n6MneFa8XiD3ZLwhdBgse7AR8idMZt5aq5VwcRUNr5CSQfOSYFo6rn/UC/2g7MLtrBHj3afElcTFonDqAxOuPHBKNHPiM4IcgvHxdUR/nx8uoUTm3XIQ="
     }
+   ]
+  },
+  {
+   "id": "nazo1-3",
+   "title": "謎1〜3",
+   "prompt": "それぞれの謎の「？」に入る牌を選べ。\n（牌の種類を選んでから、牌をタッチ）",
+   "hints": [],
+   "locks": [
+    {
+     "iv": "Q5N1ABz4l2tZlf+4",
+     "ct": "LZSjilorRvf29++vzKuMmQQtWVxJ1EYVl5UvJvVxKVcMPIWa5roXi2OkIpSxGJAfE4B4Zpe7w8a8/YzjWqdKxQ67leVOnB29NRVENPT+lNLh/4xgS8ygAQPui8o8qXU1ADZFy0MJ7n2eoXw="
+    }
+   ],
+   "tilePick": [
+    "謎1",
+    "謎2",
+    "謎3"
    ]
   },
   {
@@ -85,8 +102,8 @@ window.ESCAPE_DATA = {
    ],
    "locks": [
     {
-     "iv": "73mnpZfmoANh+J3G",
-     "ct": "Tl1OcOUrLPJ2+GUI8kjDQ00JsehKfhUDWsvvygX77TvYZgyNze9IKcwe7n6GvOUsBvgsCSg6kp7FbqUaK1Rhf8L3EMTr7SklTH+gA5K/WGEggzAbSxjdqeVgsLTcsDxuccSUMm+c7pw6iKvfQqI="
+     "iv": "JLuBH/jURsNOuvqF",
+     "ct": "GnROCjL18p0pTw5UFgFrJUzO2IdOuzewN7ha8lvStTsPtx36QWKb6KZ54dwSiTL4qya4YyI6OactAKuMiG9TRq5/f/LdGNz+DuBPMDLg9qqj8O3EpqjgNcwm/Odn0UXbT4gSCXdykpnWJlqbJRs="
     }
    ],
    "steps": [

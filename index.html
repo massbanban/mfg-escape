@@ -71,6 +71,21 @@
   .step .sel { font-size: 17px; }
   .step.enemy { border-style: dashed; color: var(--muted); display: flex; justify-content: space-between; font-size: 16px; }
   .step.enemy .dmg { color: var(--ng); }
+  /* 牌をタッチで選ぶ問題 */
+  .pick { background: var(--panel2); border: 3px solid var(--line); padding: 10px 12px; margin-bottom: 12px; }
+  .pick .row { display: flex; align-items: center; gap: 12px; }
+  .pick .who { color: var(--accent); font-size: 17px; flex: 1; }
+  .pick .who::before { content: "▶ "; }
+  .pick .chosen { width: 42px; height: 56px; border: 3px dashed var(--muted); display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 22px; }
+  .pick .chosen img { width: 100%; height: 100%; display: block; }
+  .pick .chosen.on { border: 3px solid var(--accent); }
+  .suits { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
+  .suits button { margin: 0; padding: 8px 0; font-size: 16px; box-shadow: 2px 2px 0 #000; background: var(--panel); color: var(--text); }
+  .suits button.on { background: var(--accent); color: #1a1408; }
+  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; }
+  .grid button { margin: 0; padding: 3px; background: transparent; border: 3px solid transparent; box-shadow: none; }
+  .grid button img { width: 100%; display: block; }
+  .grid button.on { border-color: var(--accent); }
   .arrow { text-align: center; color: var(--muted); line-height: 1.5; }
   .hint { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.7; }
   .foot { text-align: center; color: var(--muted); font-size: 14px; margin-top: 20px; }
@@ -79,8 +94,8 @@
 <body>
 <main id="app"><div class="card">読み込み中…</div></main>
 
-<script src="data.js?v=202612252001"></script>
-<script src="judge-core.js?v=202612252001"></script>
+<script src="data.js?v=202612260111"></script>
+<script src="judge-core.js?v=202612260111"></script>
 <script>
 (function () {
   "use strict";
@@ -164,6 +179,37 @@
     return vals;
   }
 
+  // 牌をタッチで選ぶ問題：種類（萬子・筒子・索子・字牌）→ 牌 の順に選ぶ
+  const SUITS = [
+    { name: "萬子", tiles: [1,2,3,4,5,6,7,8,9].map((n) => "man" + n) },
+    { name: "筒子", tiles: [1,2,3,4,5,6,7,8,9].map((n) => "pin" + n) },
+    { name: "索子", tiles: [1,2,3,4,5,6,7,8,9].map((n) => "sou" + n) },
+    { name: "字牌", tiles: ["ton", "nan", "shaa", "pei", "haku", "hatsu", "chun"] },
+  ];
+  const tileImg = (t) => `<img src="tiles/${t}.png" alt="">`;
+  function pickHtml(labels) {
+    return labels.map((l, i) => `<div class="pick" data-i="${i}">
+        <div class="row"><div class="who">${esc(l)}</div><div class="chosen">？</div></div>
+        <div class="suits">${SUITS.map((su, k) => `<button type="button" data-s="${k}">${su.name}</button>`).join("")}</div>
+        <div class="grid"></div></div>`).join("");
+  }
+  const picked = [];
+  function wirePick() {
+    document.querySelectorAll(".pick").forEach((el) => {
+      const i = +el.dataset.i, grid = el.querySelector(".grid"), chosen = el.querySelector(".chosen");
+      el.querySelectorAll(".suits button").forEach((b) => b.addEventListener("click", () => {
+        el.querySelectorAll(".suits button").forEach((x) => x.classList.toggle("on", x === b));
+        grid.innerHTML = SUITS[+b.dataset.s].tiles.map((t) =>
+          `<button type="button" data-t="${t}" class="${picked[i] === t ? "on" : ""}">${tileImg(t)}</button>`).join("");
+        grid.querySelectorAll("button").forEach((tb) => tb.addEventListener("click", () => {
+          picked[i] = tb.dataset.t;
+          grid.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === tb));
+          chosen.innerHTML = tileImg(picked[i]); chosen.classList.add("on");
+        }));
+      }));
+    });
+  }
+
   // 一度正解した謎は、もう一度開いても正解画面を出す（同じ端末のみ）
   if (cleared[q.id] && !retry) { showClear(cleared[q.id]); return; }
 
@@ -171,9 +217,11 @@
       <div class="label">${esc(q.title)}</div>
       ${q.steps
         ? (q.prompt ? `<div class="status">${esc(q.prompt)}</div>` : "")
-        : `<h1>答えは？</h1>${q.prompt ? `<p class="prompt">${esc(q.prompt)}</p>` : ""}`}
+        : `<h1>${q.tilePick ? "牌を選べ" : "答えは？"}</h1>${q.prompt ? `<p class="prompt">${esc(q.prompt)}</p>` : ""}`}
       <form id="f" autocomplete="off">
-        ${q.steps ? stepsHtml(q.steps) : `<input id="a" placeholder="ここに答えを入力" autocapitalize="off" spellcheck="false">`}
+        ${q.steps ? stepsHtml(q.steps)
+          : q.tilePick ? pickHtml(q.tilePick)
+          : `<input id="a" placeholder="ここに答えを入力" autocapitalize="off" spellcheck="false">`}
         <button id="b">判定する</button>
       </form>
       <div class="result" id="r"></div>
@@ -183,6 +231,7 @@
   const form = document.getElementById("f"), input = document.getElementById("a"),
         btn = document.getElementById("b"), out = document.getElementById("r");
   if (q.steps) wireTargets(q.steps);
+  if (q.tilePick) wirePick();
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -194,6 +243,12 @@
         return;
       }
       answer = vals.join("|"); // 例：ピンフ → ヒヨリ|リーチ|トイトイホー
+    } else if (q.tilePick) {
+      if (q.tilePick.some((_, i) => !picked[i])) {
+        void out.offsetWidth; out.className = "result ng"; out.textContent = "すべての謎の牌を選んでください。";
+        return;
+      }
+      answer = picked.join("|"); // 例：pin5|man5|sou5
     } else {
       if (!input.value.trim()) return;
       answer = input.value;
