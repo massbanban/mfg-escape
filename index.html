@@ -100,6 +100,15 @@
   .melds .none { display: flex; align-items: center; justify-content: center; font-size: 17px; }
   .melds .set:not([hidden]) { display: flex; justify-content: center; gap: 1px; }
   .melds .set img { flex: 1; min-width: 0; max-width: 36px; }
+  /* 魔法を好きな回数だけ重ねて入力する問題 */
+  .cmds { display: grid; gap: 8px; }
+  .cmds button { margin: 0; padding: 10px 12px; text-align: left; font-size: 18px; background: var(--panel2); color: var(--text); box-shadow: 2px 2px 0 #000; touch-action: manipulation; }
+  .cmds small { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+  .cmdlog { background: var(--panel2); border: 3px solid var(--line); padding: 10px 14px; margin-top: 14px; font-size: 17px; line-height: 1.7; }
+  .cmdlog .who { color: var(--accent); font-size: 15px; }
+  .cmdlog ol { margin: 4px 0 0; padding: 0; list-style: none; min-height: 1.7em; }
+  .cmdedit { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .cmdedit button { font-size: 16px; padding: 10px 0; }
   .arrow { text-align: center; color: var(--muted); line-height: 1.5; }
   .hint { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.7; }
   .foot { text-align: center; color: var(--muted); font-size: 14px; margin-top: 20px; }
@@ -108,8 +117,8 @@
 <body>
 <main id="app"><div class="card">読み込み中…</div></main>
 
-<script src="data.js?v=202612260321"></script>
-<script src="judge-core.js?v=202612260321"></script>
+<script src="data.js?v=202612291433"></script>
+<script src="judge-core.js?v=202612291433"></script>
 <script>
 (function () {
   "use strict";
@@ -252,16 +261,39 @@
     });
   }
 
+  // 魔法を好きな回数だけ重ねて入力する問題：commands = [{label, desc}]
+  //   押した順に並ぶ。何回使うかは画面からは分からない（上限は CMD_MAX）
+  const CMD_MAX = 20, cmds = [];
+  function commandHtml(list) {
+    return `<div class="cmds">${list.map((c, i) => `<button type="button" data-c="${i}">${esc(c.label)}${c.desc ? `<small>${esc(c.desc)}</small>` : ""}</button>`).join("")}</div>
+      <div class="cmdlog"><div class="who">▶ 自分の行動</div><ol id="cl"></ol></div>
+      <div class="cmdedit"><button type="button" class="sub" id="cu">ひとつ消す</button><button type="button" class="sub" id="cr">全部消す</button></div>`;
+  }
+  function wireCommands(list) {
+    const draw = () => {
+      document.getElementById("cl").innerHTML = cmds.length
+        ? cmds.map((c, i) => `<li>${i + 1}. ${esc(c)}</li>`).join("") : `<li>（魔法をえらんでください）</li>`;
+      document.getElementById("r").textContent = "";
+      document.querySelectorAll(".cmds button").forEach((b) => { b.disabled = cmds.length >= CMD_MAX; });
+    };
+    document.querySelectorAll(".cmds button").forEach((b) =>
+      b.addEventListener("click", () => { cmds.push(list[+b.dataset.c].label); draw(); }));
+    document.getElementById("cu").addEventListener("click", () => { cmds.pop(); draw(); });
+    document.getElementById("cr").addEventListener("click", () => { cmds.length = 0; draw(); });
+    draw();
+  }
+
   // 一度正解した謎は、もう一度開いても正解画面を出す（同じ端末のみ）
   if (cleared[q.id] && !retry) { showClear(cleared[q.id]); return; }
 
   app.innerHTML = `<div class="card">
       <div class="label">${esc(q.title)}</div>
-      ${q.steps
+      ${q.steps || q.commands
         ? (q.prompt ? `<div class="status">${esc(q.prompt)}</div>` : "")
         : `<h1>${q.tilePick || q.meldPick ? "牌を選べ" : "答えは？"}</h1>${q.prompt ? `<p class="prompt">${esc(q.prompt)}</p>` : ""}`}
       <form id="f" autocomplete="off">
         ${q.steps ? stepsHtml(q.steps)
+          : q.commands ? commandHtml(q.commands)
           : q.tilePick ? pickHtml(q.tilePick)
           : q.meldPick ? meldHtml(q.meldPick)
           : q.textFields ? q.textFields.map((l) => `<div class="pick"><div class="row"><div class="who">${esc(l)}</div></div>
@@ -276,6 +308,7 @@
   const form = document.getElementById("f"), input = document.getElementById("a"),
         btn = document.getElementById("b"), out = document.getElementById("r");
   if (q.steps) wireTargets(q.steps);
+  if (q.commands) wireCommands(q.commands);
   if (q.tilePick) wirePick();
   if (q.meldPick) wireMeld();
 
@@ -289,6 +322,12 @@
         return;
       }
       answer = vals.join("|"); // 例：ピンフ → ヒヨリ|リーチ|トイトイホー
+    } else if (q.commands) {
+      if (!cmds.length) {
+        void out.offsetWidth; out.className = "result ng"; out.textContent = "魔法をえらんでください。";
+        return;
+      }
+      answer = cmds.join("|"); // 例：リーチ|リーチ|スーアンコ
     } else if (q.tilePick) {
       if (q.tilePick.some((_, i) => !picked[i])) {
         void out.offsetWidth; out.className = "result ng"; out.textContent = "すべての謎の牌を選んでください。";

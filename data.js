@@ -517,6 +517,36 @@ window.ESCAPE_DATA = {
      "damage": 3000
     }
    ]
+  },
+  {
+   "id": "lastboss",
+   "title": "ラスボス戦",
+   "prompt": "トイトイ\nHP：7500\nMP：20",
+   "hints": [],
+   "locks": [
+    {
+     "iv": "9RdN/EsGgHngfyRH",
+     "ct": "eHPd9v6cm/1vz57Lm/Su1dsoAx71qP6rsO9dmf294TKsKCAMHlvgRRtysff5I79KMdOUopKVw2wdMKrHZ3ICQjRuuslkGCKoHzuItNJvnQjdcsg="
+    }
+   ],
+   "commands": [
+    {
+     "label": "リーチ",
+     "desc": "自分のHP-1000 次回攻撃力2倍"
+    },
+    {
+     "label": "ピンフ",
+     "desc": "MP消費2、単体に2000ダメージ"
+    },
+    {
+     "label": "トイトイホー",
+     "desc": "MP消費4、全体1000ダメージ"
+    },
+    {
+     "label": "スーアンコ",
+     "desc": "MP消費8、単体に24000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）"
+    }
+   ]
   }
  ]
 };
