@@ -117,14 +117,14 @@
 <body>
 <main id="app"><div class="card">読み込み中…</div></main>
 
-<script src="data.js?v=202612291433"></script>
-<script src="judge-core.js?v=202612291433"></script>
+<script src="data.js?v=202612291436"></script>
+<script src="judge-core.js?v=202612291436"></script>
 <script>
 (function () {
   "use strict";
   const app = document.getElementById("app");
   const D = window.ESCAPE_DATA;
-  const STORE = "escape-cleared3:" + D.salt.slice(0, 8);
+  const STORE = "escape-cleared4:" + D.salt.slice(0, 8);
   let cleared = {};
   try { cleared = JSON.parse(localStorage.getItem(STORE) || "{}"); } catch (e) {}
   const save = () => { try { localStorage.setItem(STORE, JSON.stringify(cleared)); } catch (e) {} };

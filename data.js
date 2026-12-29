@@ -210,8 +210,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "aO7/7v8G1cAbdEW1",
-     "ct": "v5MdTdqn+aVck7h5I3bGhXD3Yvs/s16LIOJ8Q8Udcn0NH5Q5LCvLDAC0D8Y50cbFUbaLFNGjPMiXSsWHAXbhQI+cU+uG1B+G73qpWTttPY3DDE8VYvSFaGOv1EU99P1gw9PYjCPLmpnuf/qL96cRRgqskaZIoOeJQVC9EymtvJWeQ0Vd7Y+5zzhQlQaIjnY1BbjVrmxZ+mawpyLaD8CoE/lWmkwh5qKNC2hF+cqm860V5R+9jj5nvFpw496d38tJbEaTVbJ2UUvi/+bL+D8QvN9n/pE5JrMBkj6hyPQC/hvloA=="
+     "iv": "bcIHhO+ZFO6zei7m",
+     "ct": "Bz/bbDcSv7bhAHlkHzacAtr/n6UZrzbyCu2sMfY4Y6gL8caRK1FQcqzyMvqhM+TRdU+hsUPnWb+wxvByMzRaaHkd0P7/efLmKYAkbyRGDC4vjDZmrNrBBaaTj3wEpaOM71HS0f3MXoj8hIAhx8q+L3yyzVVj1lZAP1parmEh3/KDeJpX0hDxexYI5haQpl2Ir0sxFMcoYAchqFQW/zS2tEQaxHG5fXJV4Bb7BGAuLqHW3Gx2KZENVybJK5Hgea2P5wJXOOlqdiiuFf0/dJ3jJftC5c4J3BGYHBuRm8rJohSnsA=="
     }
    ],
    "meldPick": {
@@ -379,8 +379,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "ZDxSCcHG6wO3U0hx",
-     "ct": "9asEN6wtu1auz6P/UYI4SS+QaO6gcRZnXE1WU7mbEv+m2cKpg3GdmVMQUrwfIpRQyq+6vXxZ5P8rr9i9bsJjVWFsxZoHQRy6+89xx6Wi2bqh0YHQxemfSxw3QME02dWc4ntOXCHhhPOcSlNLc1XXoA=="
+     "iv": "li47a/hnejXEnAyS",
+     "ct": "56f8eNNrf2WCw8RnlV4f8HZSzYzHoySp4YGedMdeZfjMzVB+cqq/uLXQKBB8FaqG4BgQ2x9orsabdMv2oq4/gxYCs7yI5JJF+DqB8ykiUjoLLt8W8Brb9OfcufwnB1rFQDGQhXRHSx2e6guB5nv9Zw=="
     }
    ],
    "steps": [
@@ -405,7 +405,7 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "スーアンコ",
-       "desc": "MP消費8、単体に24000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
+       "desc": "MP消費8、単体に32000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
        "targets": [
         "漆黒の翼",
         "残酷な小鬼"
@@ -434,7 +434,7 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "スーアンコ",
-       "desc": "MP消費8、単体に24000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
+       "desc": "MP消費8、単体に32000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
        "targets": [
         "漆黒の翼",
         "残酷な小鬼"
@@ -467,7 +467,7 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "スーアンコ",
-       "desc": "MP消費8、単体に24000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
+       "desc": "MP消費8、単体に32000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
        "targets": [
         "漆黒の翼",
         "残酷な小鬼"
@@ -500,7 +500,7 @@ window.ESCAPE_DATA = {
       },
       {
        "label": "スーアンコ",
-       "desc": "MP消費8、単体に24000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
+       "desc": "MP消費8、単体に32000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）",
        "targets": [
         "漆黒の翼",
         "残酷な小鬼"
@@ -525,8 +525,8 @@ window.ESCAPE_DATA = {
    "hints": [],
    "locks": [
     {
-     "iv": "9RdN/EsGgHngfyRH",
-     "ct": "eHPd9v6cm/1vz57Lm/Su1dsoAx71qP6rsO9dmf294TKsKCAMHlvgRRtysff5I79KMdOUopKVw2wdMKrHZ3ICQjRuuslkGCKoHzuItNJvnQjdcsg="
+     "iv": "xzQBxVlCTyHLqfkD",
+     "ct": "kOQmSWGtyQYFiFFq937RaeRuu6pxNz7Jwm2T3Nty8QB4ZotoUPNipHVmo8hGYvyWdjSfhVP/nvrAxfdsEXxiUJSsR3GiMOfy+AnDWlc3BOw7Fdk="
     }
    ],
    "commands": [
@@ -544,7 +544,7 @@ window.ESCAPE_DATA = {
     },
     {
      "label": "スーアンコ",
-     "desc": "MP消費8、単体に24000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）"
+     "desc": "MP消費8、単体に32000ダメージ 与えたダメージ分、自分のHP回復（最大HPまで）"
     }
    ]
   }
